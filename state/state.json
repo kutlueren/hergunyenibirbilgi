@@ -89,6 +89,12 @@
    "date": "2026-11-28T11:06:37+00:00",
    "ig_media_id": "18115491551245236",
    "permalink": "https://www.instagram.com/reel/DgSG_Z0xGAw/"
+  },
+  {
+   "id": "gunes-sisteminin-8-gezegeni",
+   "date": "2026-11-29T11:42:02+00:00",
+   "ig_media_id": "18030175733936850",
+   "permalink": "https://www.instagram.com/reel/DgUv8M3N1Dm/"
   }
  ],
  "rejected": [
@@ -97,16 +103,8 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": {
-  "key": "20261129",
-  "topic_id": "gunes-sisteminin-8-gezegeni",
-  "file_id": "BAACAgIAAxkDAAM9awwFK9JYYhwx_JqZkdVQQfwvlpUAArqnAAK44GBIZN1OccC__dc9BA",
-  "message_id": 61,
-  "caption": "Güneş Sistemi'nin 8 gezegeni 🪐 1 numaranın içine 1.300'den fazla Dünya sığar! Sence hangisi? 👇\n\n#uzay #gezegenler #astronomi #güneşsistemi #bilgi #bunlarıbiliyormuydunuz #keşfet #reels",
-  "theme": "zumrut",
-  "created": "2026-11-29T10:57:48+00:00"
- },
- "tg_offset": 518928480,
+ "pending": null,
+ "tg_offset": 518928481,
  "last_daily": "20261129",
  "last_theme": "zumrut"
 }
