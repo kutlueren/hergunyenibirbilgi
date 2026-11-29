@@ -97,8 +97,16 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": null,
+ "pending": {
+  "key": "20261129",
+  "topic_id": "gunes-sisteminin-8-gezegeni",
+  "file_id": "BAACAgIAAxkDAAM9awwFK9JYYhwx_JqZkdVQQfwvlpUAArqnAAK44GBIZN1OccC__dc9BA",
+  "message_id": 61,
+  "caption": "Güneş Sistemi'nin 8 gezegeni 🪐 1 numaranın içine 1.300'den fazla Dünya sığar! Sence hangisi? 👇\n\n#uzay #gezegenler #astronomi #güneşsistemi #bilgi #bunlarıbiliyormuydunuz #keşfet #reels",
+  "theme": "zumrut",
+  "created": "2026-11-29T10:57:48+00:00"
+ },
  "tg_offset": 518928480,
- "last_daily": "20261128",
- "last_theme": "kutup"
+ "last_daily": "20261129",
+ "last_theme": "zumrut"
 }
