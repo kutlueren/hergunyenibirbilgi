@@ -109,8 +109,16 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": null,
+ "pending": {
+  "key": "20261201",
+  "topic_id": "dunyanin-en-yuksek-5-tv-kulesi",
+  "file_id": "BAACAgIAAxkDAANDaw6oFfJlQ3Q68CbkjGDn-K9TLVsAAq2lAAJyFnBIwTh7hoUQR9s9BA",
+  "message_id": 67,
+  "caption": "Dünyanın en yüksek 5 TV kulesi 🗼 1 numara Eyfel'in neredeyse 2 katı! Sence hangisi? 👇\n\n#kule #mimari #dünya #mühendislik #bilgi #reels #keşfet",
+  "theme": "gece",
+  "created": "2026-12-01T10:57:25+00:00"
+ },
  "tg_offset": 518928482,
- "last_daily": "20261130",
- "last_theme": "kutup"
+ "last_daily": "20261201",
+ "last_theme": "gece"
 }
