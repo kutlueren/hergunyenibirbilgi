@@ -107,6 +107,12 @@
    "date": "2026-12-01T12:22:00+00:00",
    "ig_media_id": "18110064380327238",
    "permalink": "https://www.instagram.com/reel/DgZ-EhtNEy6/"
+  },
+  {
+   "id": "dunyanin-en-buyuk-5-hidroelektrik-santrali",
+   "date": "2026-12-02T14:44:20+00:00",
+   "ig_media_id": "18649805398002384",
+   "permalink": "https://www.instagram.com/reel/DgczKbOKc2m/"
   }
  ],
  "rejected": [
@@ -115,16 +121,8 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": {
-  "key": "20261202",
-  "topic_id": "dunyanin-en-buyuk-5-hidroelektrik-santrali",
-  "file_id": "BAACAgIAAxkDAANIaw_5xzqn7pcr6AcfE-QHKRqPqPAAAgy2AAKAQYFImRPU3rS0ml49BA",
-  "message_id": 72,
-  "caption": "Dünyanın en büyük 5 hidroelektrik santrali ⚡ 1 numaranın barajı Dünya'nın dönüşünü bile yavaşlattı! Sence hangisi? 👇\n\n#enerji #baraj #mühendislik #elektrik #bilgi #reels #keşfet",
-  "theme": "col",
-  "created": "2026-12-02T10:58:15+00:00"
- },
- "tg_offset": 518928484,
+ "pending": null,
+ "tg_offset": 518928485,
  "last_daily": "20261202",
  "last_theme": "col"
 }
