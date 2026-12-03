@@ -113,6 +113,12 @@
    "date": "2026-12-02T14:44:20+00:00",
    "ig_media_id": "18649805398002384",
    "permalink": "https://www.instagram.com/reel/DgczKbOKc2m/"
+  },
+  {
+   "id": "turkiyenin-en-yuksek-5-dagi",
+   "date": "2026-12-03T12:03:37+00:00",
+   "ig_media_id": "18123417596274198",
+   "permalink": "https://www.instagram.com/reel/DgfFfM2M9-C/"
   }
  ],
  "rejected": [
@@ -121,16 +127,8 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": {
-  "key": "20261203",
-  "topic_id": "turkiyenin-en-yuksek-5-dagi",
-  "file_id": "BAACAgIAAxkDAANLaxFLKJHNXN-t1Skv1IaFrk4nvtwAAt69AAKAQZFIr9C6wBd3a0E9BA",
-  "message_id": 75,
-  "caption": "Türkiye'nin en yüksek 5 dağı 🏔️ 1 numara 5.000 metreyi aşan tek dağımız! Sence hangisi? 👇\n\n#türkiye #dağ #doğa #coğrafya #bilgi #reels #keşfet",
-  "theme": "mercan",
-  "created": "2026-12-03T10:57:44+00:00"
- },
- "tg_offset": 518928485,
+ "pending": null,
+ "tg_offset": 518928493,
  "last_daily": "20261203",
  "last_theme": "mercan"
 }
