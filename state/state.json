@@ -119,6 +119,12 @@
    "date": "2026-12-03T12:03:37+00:00",
    "ig_media_id": "18123417596274198",
    "permalink": "https://www.instagram.com/reel/DgfFfM2M9-C/"
+  },
+  {
+   "id": "dunyanin-en-kalabalik-10-sehri",
+   "date": "2026-12-04T16:24:19+00:00",
+   "ig_media_id": "18375870469245311",
+   "permalink": "https://www.instagram.com/reel/DgiIMKlJkjM/"
   }
  ],
  "rejected": [
@@ -127,16 +133,8 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": {
-  "key": "20261204",
-  "topic_id": "dunyanin-en-kalabalik-10-sehri",
-  "file_id": "BAACAgIAAxkDAANOaxKctQ0wIYLAyUw9tSbF59JW8LMAAqCiAAIxYplIzGCd9KwDOeA9BA",
-  "message_id": 78,
-  "caption": "Dünyanın en kalabalık 10 şehri 🌆 Listede Asya dışından sadece 1 şehir var! Sence 1 numara hangisi? 👇\n\n#şehir #nüfus #dünya #coğrafya #bilgi #reels #keşfet",
-  "theme": "okyanus",
-  "created": "2026-12-04T10:57:58+00:00"
- },
- "tg_offset": 518928493,
+ "pending": null,
+ "tg_offset": 518928494,
  "last_daily": "20261204",
  "last_theme": "okyanus"
 }
