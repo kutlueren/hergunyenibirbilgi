@@ -125,6 +125,12 @@
    "date": "2026-12-04T16:24:19+00:00",
    "ig_media_id": "18375870469245311",
    "permalink": "https://www.instagram.com/reel/DgiIMKlJkjM/"
+  },
+  {
+   "id": "avrupanin-en-buyuk-5-golu",
+   "date": "2026-12-05T11:03:25+00:00",
+   "ig_media_id": "18086482241378533",
+   "permalink": "https://www.instagram.com/reel/DgkIMSqhjQE/"
   }
  ],
  "rejected": [
@@ -133,16 +139,8 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": {
-  "key": "20261205",
-  "topic_id": "avrupanin-en-buyuk-5-golu",
-  "file_id": "BAACAgIAAxkDAANRaxPt-k-OjNxECTU1swABarqstxomAAKVqAACTdOgSBebiDT2V_5PPQQ",
-  "message_id": 81,
-  "caption": "Avrupa'nın en büyük 5 gölü 💧 1 numara, 2. sıradakinin neredeyse 2 katı! Sence hangisi? 👇\n\n#avrupa #göl #doğa #coğrafya #bilgi #reels #keşfet",
-  "theme": "safir",
-  "created": "2026-12-05T10:56:59+00:00"
- },
- "tg_offset": 518928494,
+ "pending": null,
+ "tg_offset": 518928495,
  "last_daily": "20261205",
  "last_theme": "safir"
 }
