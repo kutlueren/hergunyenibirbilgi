@@ -2,10 +2,10 @@ name: Günlük video
 
 on:
   schedule:
-    # GitHub sadece UTC bilir: iki saatte tetiklenir, script Berlin saatine bakıp
-    # yalnızca ~11:50'deki çalışmayı kullanır → video yaz/kış saatinde de ~12:00'de gelir.
-    - cron: "50 9 * * *"
-    - cron: "50 10 * * *"
+    # Asıl video Claude'un özel videosu (~11:30-12:30, bespoke/REHBER.md). Bu zamanlayıcı yalnızca
+    # son yedek: GitHub sadece UTC bilir, script Berlin saatine bakıp ~12:45'teki çalışmayı kullanır.
+    - cron: "45 10 * * *"
+    - cron: "45 11 * * *"
   workflow_dispatch:
     inputs:
       ozel_ref:

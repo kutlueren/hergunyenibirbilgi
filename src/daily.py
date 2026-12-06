@@ -55,7 +55,7 @@ def check_video(path):
     return None
 
 
-SEND_WINDOW = (dt.time(11, 30), dt.time(13, 30))  # Berlin saati; video ~12:00'de gelsin
+SEND_WINDOW = (dt.time(12, 35), dt.time(14, 30))  # Berlin saati; zamanlanmış çalışma sadece son yedek
 
 
 def main():
