@@ -145,7 +145,15 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": null,
+ "pending": {
+  "key": "20261206",
+  "topic_id": "dunyanin-en-derin-5-golu",
+  "file_id": "BAACAgIAAxkDAANXaxXNNSWPgVlPOz_m5mNPX2ouZnQAAqS5AALRTLFICY9dI1cWEoQ9BA",
+  "message_id": 87,
+  "caption": "Dünyanın en derin 5 gölü 🌊 1 numara dünyadaki tatlı suyun 5'te 1'ini tutuyor! Sence hangisi? 👇\n\n#göl #doğa #dünya #coğrafya #bilgi #reels #keşfet",
+  "theme": "özel",
+  "created": "2026-12-06T21:01:41+00:00"
+ },
  "tg_offset": 518928496,
  "last_daily": "20261206",
  "last_theme": "lavanta"
