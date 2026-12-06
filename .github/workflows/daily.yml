@@ -54,6 +54,7 @@ jobs:
           rm v.tar.bz2 && ls -la
 
       - name: Videoyu üret ve Telegram'a gönder
+        id: daily
         env:
           TZ: Europe/Berlin
           EVENT: ${{ github.event_name }}
@@ -75,6 +76,8 @@ jobs:
           if [ -n "${{ inputs.ozel_ref }}" ]; then git push -q origin --delete "${{ inputs.ozel_ref }}" || true; fi
 
       - name: Onayı bekle ve paylaş
+        # sadece bu çalışma video gönderdiyse (atlanan zamanlanmış çalışmalar saatlerce boşuna beklemesin)
+        if: steps.daily.outputs.sent == 'true'
         env:
           WAIT_SECONDS: "19800"   # 5,5 saat; butona basıldığı anda paylaşır ve biter
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}

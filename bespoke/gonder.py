@@ -2,6 +2,7 @@
 
   python3 bespoke/gonder.py video.mp4 <topic_id>   # push to branch `ozel` and start daily.yml with it
   python3 bespoke/gonder.py --sablon               # start daily.yml with the template renderer
+  ... --zorla                                       # (test only) send even if today's video already went out
 
 Refuses to start anything if today's video was already sent or a pipeline run is active,
 so a late bespoke run can never produce a second video on the same day."""
@@ -18,11 +19,16 @@ def sh(*a, **k):
     return subprocess.run(a, check=True, capture_output=True, text=True, **k).stdout
 
 
+FORCE = "--zorla" in sys.argv
+if FORCE:
+    sys.argv.remove("--zorla")
+
+
 def guard():
     sh("git", "-C", ROOT, "pull", "-q", "--rebase", "origin", "main")
     st = json.load(open(os.path.join(ROOT, "state", "state.json")))
     today = dt.datetime.now(ZoneInfo("Europe/Berlin")).strftime("%Y%m%d")
-    if st.get("last_daily") == today:
+    if st.get("last_daily") == today and not FORCE:
         sys.exit("Bugünün videosu zaten gönderilmiş; hiçbir şey tetiklenmedi.")
     runs = json.loads(sh("gh", "run", "list", "-R", REPO, "-L", "10", "--json", "status,workflowName"))
     if any(r["status"] in ("queued", "in_progress", "waiting", "pending") and r["workflowName"] in ("Günlük video", "Onay kontrolü") for r in runs):

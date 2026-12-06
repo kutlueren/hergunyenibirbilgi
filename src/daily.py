@@ -121,6 +121,9 @@ def main():
                     "created": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}
     s["last_daily"] = key
     S.save(s)
+    if os.environ.get("GITHUB_OUTPUT"):            # tells the workflow to wait for the approval button
+        with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+            f.write("sent=true\n")
     if left <= 5:
         tg.send_message(f"📚 Konu bankasında {left} konu kaldı, yenilerini eklemeyi unutma.")
 
