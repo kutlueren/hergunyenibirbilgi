@@ -46,9 +46,14 @@ def _english(word):
     """Phonemes for one English word, mapped onto the Turkish voice's sounds."""
     global _ESPEAK
     if _ESPEAK is None:
-        import piper
-        from piper.phonemize_espeak import EspeakPhonemizer
-        _ESPEAK = EspeakPhonemizer(os.path.join(os.path.dirname(piper.__file__), "espeak-ng-data"))
+        from piper import phonemize_espeak as pe
+        # use piper's own data dir: since piper-tts 1.9 the package lives in "piper_tts" and
+        # "piper" is only a shim, so a path built from piper.__file__ no longer exists
+        data = getattr(pe, "ESPEAK_DATA_DIR", None)
+        if data is None:
+            import piper
+            data = os.path.join(os.path.dirname(piper.__file__), "espeak-ng-data")
+        _ESPEAK = pe.EspeakPhonemizer(data)
     raw = "".join(ch for sent in _ESPEAK.phonemize("en-us", word) for ch in sent if ch != " ")
     # the English tap (as in "water") is already "ɾ"; turn it into "d" before "ɹ" becomes "ɾ"
     raw = raw.replace("ɾ", "d")
