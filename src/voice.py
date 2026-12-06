@@ -172,33 +172,74 @@ def phonemes_for(pv, text):
     return [[ch for i, p in enumerate(ws) for ch in (p + ([" "] if i < len(ws) - 1 else []))] for ws in words_per_sent]
 
 
-def synth(pv, text, cfg):
+# pause after a sentence, by its last character (seconds)
+PAUSE = {"!": 0.34, "?": 0.34, ".": 0.26, ":": 0.2, ";": 0.2}
+# the #1 reveal: "Ve bir numara, X!" -> a beat after "Ve bir numara", and X a little slower
+REVEAL = re.compile(r"^\s*(ve bir numara)[,!.…]*\s*", re.I)
+
+
+def synth(pv, text, cfg, reveal=True):
     sr = pv.config.sample_rate
     parts = []
-    for ph in phonemes_for(pv, text):
+    m = REVEAL.match(text) if reveal else None
+    if m:                                   # dramatic beat before the answer
+        a, _ = synth(pv, m.group(1) + "...", cfg, reveal=False)
+        slow = type(cfg)(length_scale=cfg.length_scale * 1.07, noise_scale=cfg.noise_scale, noise_w_scale=cfg.noise_w_scale)
+        rest, _ = synth(pv, text[m.end():], slow, reveal=False)
+        return np.concatenate([a, np.zeros(int(0.42 * sr), np.float32), rest]), sr
+    sents = phonemes_for(pv, text)
+    for i, ph in enumerate(sents):
         audio = pv.phoneme_ids_to_audio(pv.phonemes_to_ids(ph), cfg)
         if isinstance(audio, tuple): audio = audio[0]
         a = np.asarray(audio, dtype=np.float32)
         if a.dtype.kind == "i" or np.abs(a).max() > 1.5: a = a / 32768.0
-        parts += [a, np.zeros(int(0.12 * sr), np.float32)]
+        end = next((c for c in reversed(ph) if c.strip()), ".")
+        parts += [a, np.zeros(int(PAUSE.get(end, 0.2) * sr), np.float32)]
     return np.concatenate(parts[:-1]), sr
+
+
+# broadcast-style polish: cut rumble and mud, add presence and air, gentle compression,
+# then a proper (soxr / swr) resample to 44.1 kHz instead of linear interpolation
+POLISH = ("highpass=f=75,equalizer=f=280:t=q:w=1.2:g=-2.5,equalizer=f=3200:t=q:w=1.0:g=2.5,"
+          "highshelf=f=9000:g=2,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=2,"
+          "aresample=44100")
+
+
+def _polish(w, sr, out_path):
+    """Runs POLISH through ffmpeg; falls back to plain resampling if ffmpeg is missing."""
+    import subprocess, tempfile
+    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as tmp:
+        raw = tmp.name
+    with wave.open(raw, "wb") as f:
+        f.setnchannels(1); f.setsampwidth(2); f.setframerate(sr)
+        f.writeframes((np.clip(w, -1, 1) * 32767).astype(np.int16).tobytes())
+    try:
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af", POLISH, "-ac", "1", "-ar", "44100", out_path],
+                       check=True, capture_output=True, timeout=120)
+        with wave.open(out_path) as f:
+            x = np.frombuffer(f.readframes(f.getnframes()), np.int16) / 32767
+    except Exception:
+        n = int(len(w) * 44100 / sr)
+        x = np.interp(np.linspace(0, len(w) - 1, n), np.arange(len(w)), w)
+    finally:
+        os.unlink(raw)
+    x = x / max(1e-6, np.abs(x).max()) * 0.9
+    with wave.open(out_path, "wb") as f:
+        f.setnchannels(1); f.setsampwidth(2); f.setframerate(44100)
+        f.writeframes((x * 32767).astype(np.int16).tobytes())
+    return len(x) / 44100
 
 
 def synthesize_all(lines, outdir, model_path):
     from piper import PiperVoice, SynthesisConfig
     os.makedirs(outdir, exist_ok=True)
     pv = PiperVoice.load(model_path)
-    cfg = SynthesisConfig(length_scale=1 / SPEED, noise_scale=0.667, noise_w_scale=0.8)
+    cfg = SynthesisConfig(length_scale=1 / SPEED, noise_scale=0.667, noise_w_scale=0.85)
     durs = {}
     for k, line in lines.items():
         w, sr = synth(pv, line, cfg)
         thr = 0.01 * np.abs(w).max(); idx = np.where(np.abs(w) > thr)[0]
         w = w[max(0, idx[0] - 200): idx[-1] + int(0.08 * sr)]
         w = w / np.abs(w).max() * 0.9
-        n = int(len(w) * 44100 / sr)
-        w = np.interp(np.linspace(0, len(w) - 1, n), np.arange(len(w)), w)
-        with wave.open(os.path.join(outdir, f"{k}.wav"), "wb") as f:
-            f.setnchannels(1); f.setsampwidth(2); f.setframerate(44100)
-            f.writeframes((w * 32767).astype(np.int16).tobytes())
-        durs[k] = n / 44100
+        durs[k] = _polish(w, sr, os.path.join(outdir, f"{k}.wav"))
     return durs
