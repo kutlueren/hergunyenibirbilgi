@@ -131,6 +131,12 @@
    "date": "2026-12-05T11:03:25+00:00",
    "ig_media_id": "18086482241378533",
    "permalink": "https://www.instagram.com/reel/DgkIMSqhjQE/"
+  },
+  {
+   "id": "gezegenlerin-uydu-sayisi",
+   "date": "2026-12-06T18:59:49+00:00",
+   "ig_media_id": "18130946767912199",
+   "permalink": "https://www.instagram.com/reel/DgnjnWuPZCL/"
   }
  ],
  "rejected": [
@@ -139,16 +145,8 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": {
-  "key": "20261206",
-  "topic_id": "gezegenlerin-uydu-sayisi",
-  "file_id": "BAACAgIAAxkDAANUaxWu0VpCMkTTkDUnQ98lEcRQg_cAAn6vAAJN07BIZDKtpvPbQJo9BA",
-  "message_id": 84,
-  "caption": "En çok uydusu olan 5 gezegen 🪐 1 numaranın uydu sayısı diğerlerinin toplamından fazla! Sence hangisi? 👇\n\n#uzay #gezegen #astronomi #güneşsistemi #bilgi #reels #keşfet",
-  "theme": "lavanta",
-  "created": "2026-12-06T18:52:01+00:00"
- },
- "tg_offset": 518928495,
+ "pending": null,
+ "tg_offset": 518928496,
  "last_daily": "20261206",
  "last_theme": "lavanta"
 }
