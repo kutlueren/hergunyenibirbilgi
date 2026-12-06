@@ -139,8 +139,16 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": null,
+ "pending": {
+  "key": "20261206",
+  "topic_id": "gezegenlerin-uydu-sayisi",
+  "file_id": "BAACAgIAAxkDAANUaxWu0VpCMkTTkDUnQ98lEcRQg_cAAn6vAAJN07BIZDKtpvPbQJo9BA",
+  "message_id": 84,
+  "caption": "En çok uydusu olan 5 gezegen 🪐 1 numaranın uydu sayısı diğerlerinin toplamından fazla! Sence hangisi? 👇\n\n#uzay #gezegen #astronomi #güneşsistemi #bilgi #reels #keşfet",
+  "theme": "lavanta",
+  "created": "2026-12-06T18:52:01+00:00"
+ },
  "tg_offset": 518928495,
- "last_daily": "20261205",
- "last_theme": "safir"
+ "last_daily": "20261206",
+ "last_theme": "lavanta"
 }
