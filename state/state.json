@@ -151,8 +151,16 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": null,
+ "pending": {
+  "key": "20261207",
+  "topic_id": "afrikanin-en-yuksek-5-dagi",
+  "file_id": "BAACAgIAAxkDAANaaxXroZJVjjpQqfSg6FTNyHzwWZkAApe6AALRTLFIJFQQbqwiSe09BA",
+  "message_id": 90,
+  "caption": "Afrika'nın en yüksek 5 dağı 🏔️ 1 numara dünyanın tek başına duran en yüksek dağı! Sence hangisi? 👇\n\n#afrika #dağ #doğa #coğrafya #bilgi #reels #keşfet",
+  "theme": "özel",
+  "created": "2026-12-06T23:11:30+00:00"
+ },
  "tg_offset": 518928497,
- "last_daily": "20261206",
+ "last_daily": "20261207",
  "last_theme": "lavanta"
 }
