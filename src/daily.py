@@ -1,5 +1,5 @@
 """Daily job: pick the next topic, render the video and send it to Telegram for approval."""
-import datetime as dt, os, shutil, sys, traceback
+import datetime as dt, json, os, shutil, subprocess, sys, traceback
 
 from . import state as S
 from .render import render
@@ -16,6 +16,43 @@ ROOT = S.ROOT
 def caption_for(t):
     """Instagram caption + hashtags. Never contains the #1 answer (see spoilers.py)."""
     return safe_caption(t)
+
+
+def ozel_video(ref, topic, work):
+    """Claude's bespoke video for today's topic, pushed to branch `ref` as video.mp4 + meta.json.
+    Returns (path, None) when it passes every check, otherwise (None, reason) -> the template is used."""
+    try:
+        subprocess.run(["git", "fetch", "-q", "--depth", "1", "origin", ref], cwd=ROOT, check=True, capture_output=True, timeout=180)
+        meta = json.loads(subprocess.run(["git", "show", "FETCH_HEAD:meta.json"], cwd=ROOT, check=True, capture_output=True, timeout=60).stdout)
+        if meta.get("topic_id") != topic["id"]:
+            return None, f"özel video başka konu için ({meta.get('topic_id')}), sıradaki: {topic['id']}"
+        path = os.path.join(work, "video.mp4")
+        with open(path, "wb") as f:
+            f.write(subprocess.run(["git", "show", "FETCH_HEAD:video.mp4"], cwd=ROOT, check=True, capture_output=True, timeout=120).stdout)
+        return (path, None) if not (why := check_video(path)) else (None, why)
+    except Exception as e:
+        return None, f"özel video alınamadı: {e}"
+
+
+def check_video(path):
+    """Instagram Reels format checks. Returns a reason string if the file is not usable."""
+    try:
+        info = json.loads(subprocess.run(["ffprobe", "-v", "error", "-print_format", "json", "-show_streams", "-show_format", path],
+                                         check=True, capture_output=True, timeout=60).stdout)
+    except Exception as e:
+        return f"ffprobe okuyamadı: {e}"
+    v = [x for x in info["streams"] if x["codec_type"] == "video"]
+    a = [x for x in info["streams"] if x["codec_type"] == "audio"]
+    dur = float(info["format"].get("duration", 0)); size = os.path.getsize(path)
+    if not v or (v[0]["width"], v[0]["height"]) != (1080, 1920) or v[0]["codec_name"] != "h264":
+        return "görüntü 1080x1920 H.264 değil"
+    if not a:
+        return "ses yok"
+    if not 15 <= dur <= 90:
+        return f"süre uygun değil ({dur:.0f} sn)"
+    if size > 100 * 1024 * 1024:
+        return "dosya 100 MB'tan büyük"
+    return None
 
 
 SEND_WINDOW = (dt.time(11, 30), dt.time(13, 30))  # Berlin saati; video ~12:00'de gelsin
@@ -48,21 +85,32 @@ def main():
     work = os.path.join(ROOT, "work"); shutil.rmtree(work, ignore_errors=True); os.makedirs(work)
     img_dir = os.path.join(work, "images")
     got = []
-    if os.environ.get("PEXELS_API_KEY"):
+    ozel, ozel_note = None, None
+    if os.environ.get("OZEL_REF"):
+        ozel, ozel_note = ozel_video(os.environ["OZEL_REF"], topic, work)
+        if ozel_note:
+            print("Özel video kullanılamadı:", ozel_note)
+    if not ozel and os.environ.get("PEXELS_API_KEY"):
         got = fetch_photos(topic, img_dir, os.environ["PEXELS_API_KEY"],
                            ratio=float(os.environ.get("PHOTO_RATIO", "0.5")), seed=key)
-    prev = s.get("last_theme") or (s["published"][-1].get("theme") if s.get("published") else None)
-    # sometimes the classic scenes, sometimes the continuous camera animation (where the visual supports it)
-    anim = random.choice(["kamera", "klasik"]) if topic.get("gorsel") in CAMERA_VISUALS else "klasik"
-    theme = render(path, work, theme=pick_theme(exclude=prev), img_dir=img_dir, animasyon=anim)
-    s["last_theme"] = theme
+    if ozel:
+        theme, stil = "özel", "özel tasarım"
+    else:
+        prev = s.get("last_theme") or (s["published"][-1].get("theme") if s.get("published") else None)
+        # sometimes the classic scenes, sometimes the continuous camera animation (where the visual supports it)
+        anim = random.choice(["kamera", "klasik"]) if topic.get("gorsel") in CAMERA_VISUALS else "klasik"
+        theme = render(path, work, theme=pick_theme(exclude=prev), img_dir=img_dir, animasyon=anim)
+        s["last_theme"] = theme
+        stil = "animasyonlu" if anim == "kamera" else "klasik"
 
     cap = caption_for(topic)
     left = S.remaining(s) - 1
-    msg = (f"📅 {today.strftime('%d.%m.%Y')} · {topic['id']}\n🎨 Tema: {theme} · 🎬 Stil: {'animasyonlu' if anim == 'kamera' else 'klasik'} · 📷 Foto: {len(got)}\n"
+    msg = (f"📅 {today.strftime('%d.%m.%Y')} · {topic['id']}\n🎨 Tema: {theme} · 🎬 Stil: {stil} · 📷 Foto: {len(got)}\n"
            f"📚 Kalan konu: {left}\n👉 ✅ Paylaş'a bastığın anda Instagram'a yüklenir.\n\n— Instagram açıklaması —\n{cap}")
     if topic.get("notlar"):
         msg += f"\n\n📝 Not: {topic['notlar']}"
+    if ozel_note:
+        msg += f"\n\n🔁 Özel video kullanılamadı, şablonla üretildi: {ozel_note}"
     sp = find_spoilers(topic)
     if sp:
         msg += "\n\n⚠️ Cevabı erken veren yerler (açıklama/hashtag'den otomatik çıkarıldı; videodakileri kontrol et):\n" + \

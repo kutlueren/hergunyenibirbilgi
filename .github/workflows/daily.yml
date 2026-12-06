@@ -6,7 +6,12 @@ on:
     # yalnızca ~11:50'deki çalışmayı kullanır → video yaz/kış saatinde de ~12:00'de gelir.
     - cron: "50 9 * * *"
     - cron: "50 10 * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      ozel_ref:
+        description: "Claude'un hazırladığı özel videonun dalı (boşsa şablonla üretilir)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -52,6 +57,7 @@ jobs:
         env:
           TZ: Europe/Berlin
           EVENT: ${{ github.event_name }}
+          OZEL_REF: ${{ inputs.ozel_ref }}
           PIPER_MODEL: ${{ github.workspace }}/.piper/tr_TR-fahrettin-medium.onnx
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -65,6 +71,8 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add state/state.json
           git diff --cached --quiet || (git commit -m "durum: günlük video $(date +%F)" && git pull --rebase && git push)
+          # özel video dalı artık gereksiz (video Telegram'da)
+          if [ -n "${{ inputs.ozel_ref }}" ]; then git push -q origin --delete "${{ inputs.ozel_ref }}" || true; fi
 
       - name: Onayı bekle ve paylaş
         env:

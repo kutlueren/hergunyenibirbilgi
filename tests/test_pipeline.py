@@ -160,8 +160,57 @@ def test_no_spoilers():
     print("spoiler check ok")
 
 
+def test_ozel():
+    """Claude's bespoke video is used when it passes the checks; otherwise the template renders."""
+    import subprocess
+    from src import daily
+    tmp = tempfile.mkdtemp(); S.PATH = os.path.join(tmp, "state.json")
+    os.environ.update(TELEGRAM_BOT_TOKEN="TEST", TELEGRAM_CHAT_ID="42"); os.environ.pop("PEXELS_API_KEY", None)
+    good = os.path.join(tmp, "ozel.mp4")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "color=c=navy:s=1080x1920:r=30:d=20",
+                    "-f", "lavfi", "-i", "sine=f=440:d=20", "-c:v", "libx264", "-preset", "ultrafast", "-pix_fmt", "yuv420p",
+                    "-c:a", "aac", "-shortest", good], check=True)
+    assert daily.check_video(good) is None
+    bad = os.path.join(tmp, "bad.mp4")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "color=c=navy:s=720x1280:r=30:d=5",
+                    "-c:v", "libx264", "-preset", "ultrafast", "-pix_fmt", "yuv420p", bad], check=True)
+    assert daily.check_video(bad)
+    real_render, real_ozel = daily.render, daily.ozel_video
+    msgs = []
+    def fake_render(path, work, **k):
+        shutil.copy(good, os.path.join(work, "video.mp4")); msgs.append("template"); return "okyanus"
+    def no_render(*a, **k):
+        raise AssertionError("template must not render when the bespoke video is fine")
+    try:
+        with responses.RequestsMock(assert_all_requests_are_fired=False) as rs:
+            def send_video(req):
+                msgs.append(re.search(rb'name="caption"\r\n\r\n(.*?)\r\n--', req.body, re.S).group(1).decode())
+                return (200, {}, json.dumps({"ok": True, "result": {"message_id": 7, "video": {"file_id": "F"}}}))
+            rs.add_callback(responses.POST, f"{TG}/sendVideo", callback=send_video)
+            rs.add(responses.POST, f"{TG}/sendMessage", json={"ok": True, "result": {"message_id": 8}})
+            os.environ["OZEL_REF"] = "ozel"
+            # 1) bespoke video OK -> sent as is
+            daily.render = no_render
+            def ok(ref, topic, work):
+                p = os.path.join(work, "video.mp4"); shutil.copy(good, p); return p, None
+            daily.ozel_video = ok
+            daily.main()
+            assert "özel tasarım" in msgs[-1], msgs[-1]
+            # 2) bespoke video unusable -> template, with a note
+            s = json.load(open(S.PATH)); s["pending"] = None; s["last_daily"] = None; json.dump(s, open(S.PATH, "w"))
+            daily.render = fake_render
+            daily.ozel_video = lambda ref, topic, work: (None, "süre uygun değil (5 sn)")
+            daily.main()
+            assert msgs[-2] == "template" and "🔁 Özel video kullanılamadı" in msgs[-1], msgs[-2:]
+    finally:
+        daily.render, daily.ozel_video = real_render, real_ozel
+        os.environ.pop("OZEL_REF", None); shutil.rmtree(tmp)
+    print("ozel video ok")
+
+
 if __name__ == "__main__":
     test_no_spoilers()
+    test_ozel()
     run()
 
 def test_pipeline():
