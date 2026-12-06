@@ -25,8 +25,9 @@ if FORCE:
 
 
 def guard():
-    sh("git", "-C", ROOT, "pull", "-q", "--rebase", "origin", "main")
-    st = json.load(open(os.path.join(ROOT, "state", "state.json")))
+    # read the live state from GitHub (the local checkout may be stale or have uncommitted work)
+    import base64
+    st = json.loads(base64.b64decode(sh("gh", "api", f"repos/{REPO}/contents/state/state.json?ref=main", "--jq", ".content")))
     today = dt.datetime.now(ZoneInfo("Europe/Berlin")).strftime("%Y%m%d")
     if st.get("last_daily") == today and not FORCE:
         sys.exit("Bugünün videosu zaten gönderilmiş; hiçbir şey tetiklenmedi.")
