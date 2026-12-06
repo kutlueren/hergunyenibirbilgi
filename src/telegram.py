@@ -31,12 +31,40 @@ class Telegram:
         except Exception:
             pass
 
+    @staticmethod
+    def _video_meta(path):
+        """width/height/duration + a portrait thumbnail, so Telegram's preview has the right shape."""
+        import subprocess, tempfile
+        meta, thumb = {}, None
+        try:
+            out = json.loads(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                                             "stream=width,height:format=duration", "-of", "json", path],
+                                            check=True, capture_output=True, timeout=60).stdout)
+            st = out["streams"][0]
+            meta = {"width": st["width"], "height": st["height"], "duration": int(round(float(out["format"]["duration"])))}
+            thumb = tempfile.mktemp(suffix=".jpg")
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "1.5", "-i", path, "-frames:v", "1",
+                            "-vf", "scale=320:-2", "-q:v", "4", thumb], check=True, capture_output=True, timeout=60)
+        except Exception as e:
+            print("video meta:", e)
+            thumb = None
+        return meta, thumb
+
     def send_video_for_approval(self, path, caption, key):
         kb = self._kb(key)
+        meta, thumb = self._video_meta(path)
         with open(path, "rb") as f:
-            return self._call("sendVideo", files={"video": ("video.mp4", f, "video/mp4")}, http_timeout=300,
-                              chat_id=self.chat_id, caption=caption[:1024], supports_streaming="true",
-                              reply_markup=json.dumps(kb))
+            files = {"video": ("video.mp4", f, "video/mp4")}
+            th = open(thumb, "rb") if thumb else None
+            if th:
+                files["thumbnail"] = ("thumb.jpg", th, "image/jpeg")
+            try:
+                return self._call("sendVideo", files=files, http_timeout=300,
+                                  chat_id=self.chat_id, caption=caption[:1024], supports_streaming="true",
+                                  reply_markup=json.dumps(kb), **meta)
+            finally:
+                if th:
+                    th.close(); os.unlink(thumb)
 
     def get_updates(self, offset, wait=0):
         """wait > 0: Telegram long polling, returns as soon as an update arrives (max `wait` s)."""
