@@ -12,6 +12,10 @@ on:
         description: "Claude'un hazırladığı özel videonun dalı (boşsa şablonla üretilir)"
         required: false
         default: ""
+      ozel_betik:
+        description: "Özel video betiği (bespoke/gunluk/...py); GitHub render eder, olmazsa şablon"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -59,6 +63,7 @@ jobs:
           TZ: Europe/Berlin
           EVENT: ${{ github.event_name }}
           OZEL_REF: ${{ inputs.ozel_ref }}
+          OZEL_BETIK: ${{ inputs.ozel_betik }}
           PIPER_MODEL: ${{ github.workspace }}/.piper/tr_TR-fahrettin-medium.onnx
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

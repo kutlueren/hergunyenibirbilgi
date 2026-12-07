@@ -1,6 +1,7 @@
 """Hands Claude's bespoke video to the daily pipeline, or falls back to the template.
 
   python3 bespoke/gonder.py video.mp4 <topic_id>   # push to branch `ozel` and start daily.yml with it
+  python3 bespoke/gonder.py --betik bespoke/gunluk/X.py <topic_id>   # GitHub renders the (pushed) script
   python3 bespoke/gonder.py --sablon               # start daily.yml with the template renderer
   ... --zorla                                       # (test only) send even if today's video already went out
 
@@ -42,6 +43,19 @@ def main():
         guard()
         sh("gh", "workflow", "run", "daily.yml", "-R", REPO, "--ref", "main")
         print("Şablon video tetiklendi."); return
+    if sys.argv[1] == "--betik":
+        script, topic_id = sys.argv[2], sys.argv[3]
+        from src import state as S
+        st = guard()
+        _, nxt = S.next_topic(st)
+        if not nxt or nxt["id"] != topic_id or topic_id not in os.path.basename(script):
+            sys.exit(f"Sıradaki konu {nxt and nxt['id']}, betik {script}  ->  --sablon ile şablona düş.")
+        try:   # the script must already be on main, GitHub renders that copy
+            sh("gh", "api", f"repos/{REPO}/contents/{script}?ref=main", "--jq", ".sha")
+        except subprocess.CalledProcessError:
+            sys.exit(f"{script} main dalında yok: önce commit edip pushla.")
+        sh("gh", "workflow", "run", "daily.yml", "-R", REPO, "--ref", "main", "-f", f"ozel_betik={script}")
+        print(f"Özel video betiği ({topic_id}) GitHub'a verildi; render edip Telegram'a gönderecek."); return
     video, topic_id = sys.argv[1], sys.argv[2]
     from src.daily import check_video
     from src import state as S

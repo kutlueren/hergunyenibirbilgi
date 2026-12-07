@@ -34,6 +34,27 @@ def ozel_video(ref, topic, work):
         return None, f"özel video alınamadı: {e}"
 
 
+def ozel_betik(script, topic, work):
+    """Renders Claude's bespoke script for today's topic here on GitHub.
+    Returns (path, None) or (None, reason) -> the template is used."""
+    full = os.path.join(ROOT, script)
+    if not (script.startswith("bespoke/gunluk/") and script.endswith(".py") and os.path.exists(full)):
+        return None, f"betik bulunamadı: {script}"
+    if topic["id"] not in os.path.basename(script):
+        return None, f"betik başka konu için ({os.path.basename(script)}), sıradaki: {topic['id']}"
+    out = os.path.join(work, "ozel")
+    try:
+        r = subprocess.run([sys.executable, full, out], cwd=ROOT, capture_output=True, text=True, timeout=25 * 60)
+    except subprocess.TimeoutExpired:
+        return None, "betik 25 dakikada bitmedi"
+    print(r.stdout[-2000:], r.stderr[-3000:])
+    path = os.path.join(out, "video.mp4")
+    if r.returncode != 0 or not os.path.exists(path):
+        last = (r.stderr.strip().splitlines() or ["?"])[-1][:200]
+        return None, f"betik hata verdi: {last}"
+    return (path, None) if not (why := check_video(path)) else (None, why)
+
+
 def check_video(path):
     """Instagram Reels format checks. Returns a reason string if the file is not usable."""
     try:
@@ -86,7 +107,9 @@ def main():
     img_dir = os.path.join(work, "images")
     got = []
     ozel, ozel_note = None, None
-    if os.environ.get("OZEL_REF"):
+    if os.environ.get("OZEL_BETIK"):
+        ozel, ozel_note = ozel_betik(os.environ["OZEL_BETIK"], topic, work)
+    elif os.environ.get("OZEL_REF"):
         ozel, ozel_note = ozel_video(os.environ["OZEL_REF"], topic, work)
         if ozel_note:
             print("Özel video kullanılamadı:", ozel_note)

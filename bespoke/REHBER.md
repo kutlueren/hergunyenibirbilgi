@@ -14,11 +14,15 @@ Bir adım başarısız olursa şablon video devreye girer (`python3 bespoke/gond
    `F()` yazı tipleri, easing fonksiyonları, `mix_audio`, `ambient_bed`/`beat_bed`, `ping`/`whoosh`/`pop`,
    `stills`, `encode`, `check`. Örnek: `bespoke/ornekler/derin_goller.py`.
 4. Önce `stills(...)` ile en kalabalık 5-6 anı tam boyutta çiz ve **bak**: yazılar okunuyor mu,
-   bir şey taşıyor / üst üste biniyor mu, metin güvenli alanda mı. Düzelt, sonra tam render (`encode`).
-5. `check(video, topic)` boş liste dönmeli. Sonra:
-   `python3 bespoke/gonder.py <video.mp4> <konu-id>` → video Telegram'a gider (onay + Instagram aynı).
-6. Betiği (videoyu değil) `bespoke/gunluk/` altına commit edip pushla.
-7. Herhangi bir adım çözülemezse (render hatası, kontrol geçmiyor, süre yetmiyor):
+   bir şey taşıyor / üst üste biniyor mu, metin güvenli alanda mı. Düzelt. Sonra yerelde bir kez tam render
+   (`encode`) yapıp hatasız bittiğini ve `check(video, topic)` boş liste döndüğünü doğrula.
+5. Betiği commit edip main'e pushla (mesaj: "özel video betiği: <konu-id>"). Videoyu commit etme.
+6. Teslim: `python3 bespoke/gonder.py --betik bespoke/gunluk/<dosya>.py <konu-id>`.
+   **Videoyu GitHub render eder** (aynı betik, aynı Fahrettin sesi) ve Telegram'a gönderir; betik GitHub'da
+   hata verirse ya da kontrolü geçmezse GitHub kendiliğinden şablon videoya düşer (Telegram notunda yazar).
+   Betik `python3 <betik> <çıktı_klasörü>` ile çalışabilmeli ve `<çıktı_klasörü>/video.mp4` yazmalı
+   (kit.encode + örnekteki gibi `OUT = sys.argv[1]`). Dosya adında konu id'si olmalı.
+7. Herhangi bir adım çözülemezse (yerel render hatası, kontrol geçmiyor, süre yetmiyor):
    `python3 bespoke/gonder.py --sablon`. 12:30'u (Berlin) geçme; geçiyorsa şablona düş.
 
 ## Değişmez kurallar

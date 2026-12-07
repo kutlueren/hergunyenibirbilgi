@@ -202,6 +202,22 @@ def test_ozel():
             daily.ozel_video = lambda ref, topic, work: (None, "süre uygun değil (5 sn)")
             daily.main()
             assert msgs[-2] == "template" and "🔁 Özel video kullanılamadı" in msgs[-1], msgs[-2:]
+        # 3) GitHub renders a bespoke script: good script -> video, wrong topic / crash -> reason
+        tid = json.load(open(S.next_topic(S.load())[0]))["id"]
+        sdir = os.path.join(daily.ROOT, "bespoke", "gunluk"); os.makedirs(sdir, exist_ok=True)
+        okp = os.path.join(sdir, f"00000000_{tid}.py"); badp = os.path.join(sdir, f"00000001_{tid}.py")
+        open(okp, "w").write(f"import sys,os,shutil; os.makedirs(sys.argv[1],exist_ok=True); shutil.copy({good!r}, os.path.join(sys.argv[1],'video.mp4'))\n")
+        open(badp, "w").write("raise SystemExit('boom')\n")
+        w = tempfile.mkdtemp()
+        try:
+            topic = json.load(open(S.next_topic(S.load())[0]))
+            pth, why = daily.ozel_betik(f"bespoke/gunluk/00000000_{tid}.py", topic, w)
+            assert pth and why is None, why
+            assert daily.ozel_betik(f"bespoke/gunluk/00000001_{tid}.py", topic, w)[1]
+            assert "başka konu" in daily.ozel_betik("bespoke/gunluk/20261207_afrikanin-en-yuksek-5-dagi.py", topic, w)[1] or tid == "afrikanin-en-yuksek-5-dagi"
+            assert daily.ozel_betik("../etc/passwd", topic, w)[1]
+        finally:
+            os.unlink(okp); os.unlink(badp); shutil.rmtree(w)
     finally:
         daily.render, daily.ozel_video = real_render, real_ozel
         os.environ.pop("OZEL_REF", None); shutil.rmtree(tmp)
