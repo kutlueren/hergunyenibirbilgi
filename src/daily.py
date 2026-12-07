@@ -52,7 +52,11 @@ def ozel_betik(script, topic, work):
     if r.returncode != 0 or not os.path.exists(path):
         last = (r.stderr.strip().splitlines() or ["?"])[-1][:200]
         return None, f"betik hata verdi: {last}"
-    return (path, None) if not (why := check_video(path)) else (None, why)
+    if why := check_video(path):
+        return None, why
+    final = os.path.join(work, "video.mp4")      # where the rest of main() expects the video
+    shutil.move(path, final)
+    return final, None
 
 
 def check_video(path):

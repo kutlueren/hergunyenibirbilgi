@@ -212,7 +212,7 @@ def test_ozel():
         try:
             topic = json.load(open(S.next_topic(S.load())[0]))
             pth, why = daily.ozel_betik(f"bespoke/gunluk/00000000_{tid}.py", topic, w)
-            assert pth and why is None, why
+            assert why is None and pth == os.path.join(w, "video.mp4") and os.path.exists(pth), (pth, why)
             assert daily.ozel_betik(f"bespoke/gunluk/00000001_{tid}.py", topic, w)[1]
             assert "başka konu" in daily.ozel_betik("bespoke/gunluk/20261207_afrikanin-en-yuksek-5-dagi.py", topic, w)[1] or tid == "afrikanin-en-yuksek-5-dagi"
             assert daily.ozel_betik("../etc/passwd", topic, w)[1]
