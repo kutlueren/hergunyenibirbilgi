@@ -149,6 +149,12 @@
    "date": "2026-12-06T23:11:40+00:00",
    "ig_media_id": "18658494934033073",
    "permalink": "https://www.instagram.com/reel/DgoAUy1hGHK/"
+  },
+  {
+   "id": "dunyanin-en-kalabalik-8-ulkesi",
+   "date": "2026-12-07T12:24:30+00:00",
+   "ig_media_id": "17916612207483413",
+   "permalink": "https://www.instagram.com/reel/DgpbMBtCt3f/"
   }
  ],
  "rejected": [
@@ -157,16 +163,8 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": {
-  "key": "20261207",
-  "topic_id": "dunyanin-en-kalabalik-8-ulkesi",
-  "file_id": "BAACAgIAAxkDAANhaxalSzHBS1OWF06vlbK7GDeo2-EAAk6sAALRTLlIsZMQt54XeYY9BA",
-  "message_id": 97,
-  "caption": "Dünyanın en kalabalık 8 ülkesi 🌍 Her 6 kişiden 1'i 1 numarada yaşıyor! Sence hangisi? 👇\n\n#nüfus #ülke #dünya #coğrafya #bilgi #reels #keşfet",
-  "theme": "özel",
-  "created": "2026-12-07T12:23:40+00:00"
- },
- "tg_offset": 518928498,
+ "pending": null,
+ "tg_offset": 518928499,
  "last_daily": "20261207",
  "last_theme": "mercan"
 }
