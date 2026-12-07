@@ -157,8 +157,16 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": null,
+ "pending": {
+  "key": "20261207",
+  "topic_id": "dunyanin-en-kalabalik-8-ulkesi",
+  "file_id": "BAACAgIAAxkDAANdaxagxUcxiauCHOyhJjoqorNhbRMAAhOsAALRTLlIl8HEQo9WUaY9BA",
+  "message_id": 93,
+  "caption": "Dünyanın en kalabalık 8 ülkesi 🌍 Her 6 kişiden 1'i 1 numarada yaşıyor! Sence hangisi? 👇\n\n#nüfus #ülke #dünya #coğrafya #bilgi #reels #keşfet",
+  "theme": "mercan",
+  "created": "2026-12-07T12:04:22+00:00"
+ },
  "tg_offset": 518928498,
  "last_daily": "20261207",
- "last_theme": "lavanta"
+ "last_theme": "mercan"
 }
