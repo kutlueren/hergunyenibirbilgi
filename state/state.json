@@ -163,8 +163,16 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": null,
+ "pending": {
+  "key": "20261208",
+  "topic_id": "dunyanin-en-uzun-5-asma-koprusu",
+  "file_id": "BAACAgIAAxkDAANkaxfUyvC5PvQO_Ho9D9nkFHtwztAAAlGmAALWuMFIZleQTGDTCKY9BA",
+  "message_id": 100,
+  "caption": "Dünyanın en uzun 5 asma köprüsü 🌉 1 numaranın orta açıklığı 2 km'yi aşıyor! Sence hangisi? 👇\n\n#köprü #mühendislik #mimari #dünya #bilgi #reels #keşfet",
+  "theme": "özel",
+  "created": "2026-12-08T09:58:34+00:00"
+ },
  "tg_offset": 518928499,
- "last_daily": "20261207",
+ "last_daily": "20261208",
  "last_theme": "mercan"
 }
