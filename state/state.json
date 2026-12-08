@@ -155,6 +155,12 @@
    "date": "2026-12-07T12:24:30+00:00",
    "ig_media_id": "17916612207483413",
    "permalink": "https://www.instagram.com/reel/DgpbMBtCt3f/"
+  },
+  {
+   "id": "dunyanin-en-uzun-5-asma-koprusu",
+   "date": "2026-12-08T10:29:34+00:00",
+   "ig_media_id": "18115874288248013",
+   "permalink": "https://www.instagram.com/reel/Dgrys5YPBUy/"
   }
  ],
  "rejected": [
@@ -163,16 +169,8 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": {
-  "key": "20261208",
-  "topic_id": "dunyanin-en-uzun-5-asma-koprusu",
-  "file_id": "BAACAgIAAxkDAANkaxfUyvC5PvQO_Ho9D9nkFHtwztAAAlGmAALWuMFIZleQTGDTCKY9BA",
-  "message_id": 100,
-  "caption": "Dünyanın en uzun 5 asma köprüsü 🌉 1 numaranın orta açıklığı 2 km'yi aşıyor! Sence hangisi? 👇\n\n#köprü #mühendislik #mimari #dünya #bilgi #reels #keşfet",
-  "theme": "özel",
-  "created": "2026-12-08T09:58:34+00:00"
- },
- "tg_offset": 518928499,
+ "pending": null,
+ "tg_offset": 518928500,
  "last_daily": "20261208",
  "last_theme": "mercan"
 }
