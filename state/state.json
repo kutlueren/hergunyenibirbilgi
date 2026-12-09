@@ -161,6 +161,12 @@
    "date": "2026-12-08T10:29:34+00:00",
    "ig_media_id": "18115874288248013",
    "permalink": "https://www.instagram.com/reel/Dgrys5YPBUy/"
+  },
+  {
+   "id": "en-buyuk-5-cuce-gezegen",
+   "date": "2026-12-09T10:03:58+00:00",
+   "ig_media_id": "18110199251370883",
+   "permalink": "https://www.instagram.com/reel/DguUkaIhbsx/"
   }
  ],
  "rejected": [
@@ -169,16 +175,8 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": {
-  "key": "20261209",
-  "topic_id": "en-buyuk-5-cuce-gezegen",
-  "file_id": "BAACAgIAAxkDAANnaxkmTqTIBLGFClifVEnK5HQiS-gAAgOlAALWuMlIjFSn1dhLfNU9BA",
-  "message_id": 103,
-  "caption": "Güneş Sistemi'nin en büyük 5 cüce gezegeni 🌑 1 numara 76 yıl boyunca gezegen sayıldı! Sence hangisi? 👇\n\n#uzay #astronomi #güneşsistemi #gezegen #bilgi #reels #keşfet",
-  "theme": "özel",
-  "created": "2026-12-09T09:58:39+00:00"
- },
- "tg_offset": 518928500,
+ "pending": null,
+ "tg_offset": 518928505,
  "last_daily": "20261209",
  "last_theme": "mercan"
 }
