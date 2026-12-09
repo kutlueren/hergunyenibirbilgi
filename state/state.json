@@ -169,8 +169,16 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": null,
+ "pending": {
+  "key": "20261209",
+  "topic_id": "en-buyuk-5-cuce-gezegen",
+  "file_id": "BAACAgIAAxkDAANnaxkmTqTIBLGFClifVEnK5HQiS-gAAgOlAALWuMlIjFSn1dhLfNU9BA",
+  "message_id": 103,
+  "caption": "Güneş Sistemi'nin en büyük 5 cüce gezegeni 🌑 1 numara 76 yıl boyunca gezegen sayıldı! Sence hangisi? 👇\n\n#uzay #astronomi #güneşsistemi #gezegen #bilgi #reels #keşfet",
+  "theme": "özel",
+  "created": "2026-12-09T09:58:39+00:00"
+ },
  "tg_offset": 518928500,
- "last_daily": "20261208",
+ "last_daily": "20261209",
  "last_theme": "mercan"
 }
