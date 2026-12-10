@@ -33,7 +33,10 @@ Bir adım başarısız olursa şablon video devreye girer (`python3 bespoke/gond
   seslendirme metinlerini değiştirme; İngilizce adlar `{...}` ile zaten işaretli.
 - Sıra: küçükten büyüğe, sonda #1. Her maddenin adı, değeri (birimiyle), yeri ve iki bilgi satırı ekranda.
 - Format: 1080x1920, 30 fps, H.264 + AAC, 15-90 sn (genelde 35-50 sn). `encode` bunu sağlar.
-- Güvenli alan: önemli yazılar `SAFE_TOP` (220) ile `SAFE_BOTTOM` (1540) arasında, sağdan 140 px boşluk.
+- **Kompozisyon yatayda ORTALI: merkez `CX = 540` (kit.CX).** Sahneyi, başlıkları, kartları sola kaydırma.
+  Güvenli alan için içeriği iki yandan **simetrik** daralt: önemli yazılar `SAFE_LEFT` (140) ile
+  `SAFE_RIGHT` (940) arasında, `SAFE_TOP` (220) ile `SAFE_BOTTOM` (1540) arasında. Sola kaymış video
+  telefonda yamuk görünür.
 - Yazılar büyük ve kontrastlı (gövde ≥ 34 px, başlıklar ≥ 56 px, gerekiyorsa kontur/panel).
 - Fotoğraf, logo, marka, gerçek kişi görseli yok; her şey kodla çizilir.
 - Konu dosyasındaki `notlar` uyarısı varsa (ör. "yayından önce kontrol et") videoya dokunma, Telegram notu yeter.

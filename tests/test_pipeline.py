@@ -224,8 +224,32 @@ def test_ozel():
     print("ozel video ok")
 
 
+def test_approve_survives_connection_drop():
+    """A dropped Telegram connection while waiting for the button must not end the wait."""
+    from src import approve
+    from src.telegram import Telegram
+    tmp = tempfile.mkdtemp(); S.PATH = os.path.join(tmp, "state.json")
+    s = S.load(); s["pending"] = {"key": "20990101", "topic_id": "x", "file_id": "F", "message_id": 1}; S.save(s)
+    os.environ.update(TELEGRAM_BOT_TOKEN="TEST", TELEGRAM_CHAT_ID="42", WAIT_SECONDS="8")
+    calls = []
+    real = Telegram.get_updates
+    def flaky(self, offset, wait=0):
+        calls.append(wait)
+        if len(calls) == 2:
+            raise ConnectionError("Connection reset by peer")
+        return []
+    Telegram.get_updates = flaky
+    try:
+        approve.main()
+    finally:
+        Telegram.get_updates = real; os.environ.pop("WAIT_SECONDS", None); shutil.rmtree(tmp)
+    assert len(calls) >= 3, calls       # kept listening after the error
+    print("approve survives connection drop ok")
+
+
 if __name__ == "__main__":
     test_no_spoilers()
+    test_approve_survives_connection_drop()
     test_ozel()
     run()
 

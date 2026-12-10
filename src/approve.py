@@ -68,7 +68,14 @@ def main():
         left = wait_total - (time.monotonic() - start)
         wait = 0 if first else int(max(0, min(50, left)))
         first = False
-        updates = tg.get_updates(s.get("tg_offset", 0), wait=wait)
+        try:
+            updates = tg.get_updates(s.get("tg_offset", 0), wait=wait)
+        except Exception as e:      # a dropped connection while long-polling must not end the wait
+            print(f"getUpdates hatası, tekrar denenecek: {e}", flush=True)
+            if left <= 0:
+                break
+            time.sleep(5)
+            continue
         for u in updates:
             handle(tg, s, u)
             S.save(s)  # after every update, so a crash/cancel can't replay a handled button

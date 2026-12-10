@@ -11,8 +11,11 @@ from src import voice                              # noqa: E402  (Fahrettin + pr
 from src.util import fmt_num as _fmt               # noqa: E402
 
 W, H, FPS = 1080, 1920, 30
-# Instagram covers the bottom ~380 px (caption, buttons) and the top ~220 px (header):
-SAFE_TOP, SAFE_BOTTOM, SAFE_RIGHT = 220, H - 380, W - 140
+# Instagram covers the bottom ~380 px (caption, buttons) and the top ~220 px (header).
+# The composition stays CENTRED on CX = 540; keep text inside SAFE_LEFT..SAFE_RIGHT (symmetric
+# 140 px margins) instead of moving the whole picture left — a left-shifted video looks lopsided.
+CX = W // 2
+SAFE_TOP, SAFE_BOTTOM, SAFE_LEFT, SAFE_RIGHT = 220, H - 380, 140, W - 140
 GOLD = (255, 200, 60)
 
 _fc = {}
