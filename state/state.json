@@ -167,6 +167,12 @@
    "date": "2026-12-09T10:03:58+00:00",
    "ig_media_id": "18110199251370883",
    "permalink": "https://www.instagram.com/reel/DguUkaIhbsx/"
+  },
+  {
+   "id": "en-cok-altin-rezervi-olan-10-ulke",
+   "date": "2026-12-10T10:01:23+00:00",
+   "ig_media_id": "17983895108917984",
+   "permalink": "https://www.instagram.com/reel/Dgw5Li6IbmT/"
   }
  ],
  "rejected": [
@@ -175,16 +181,8 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": {
-  "key": "20261210",
-  "topic_id": "en-cok-altin-rezervi-olan-10-ulke",
-  "file_id": "BAACAgIAAxkDAANqaxp3q1Qyyd8hGPIXXXrR-0Em3JQAAl-zAAKXW9lI2M9iqTto_Sc9BA",
-  "message_id": 106,
-  "caption": "En çok altın rezervi olan 10 ülke 🥇 1 numaranın altını 2. sıradakinin 2 katından fazla! Sence hangisi? 👇\n\n#altın #ekonomi #merkezbankası #dünya #bilgi #reels #keşfet",
-  "theme": "özel",
-  "created": "2026-12-10T09:58:04+00:00"
- },
- "tg_offset": 518928505,
+ "pending": null,
+ "tg_offset": 518928506,
  "last_daily": "20261210",
  "last_theme": "mercan"
 }
