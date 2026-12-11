@@ -10,7 +10,22 @@ class Telegram:
 
     def _call(self, method, files=None, http_timeout=60, **params):
         # http_timeout = requests timeout; Telegram's own "timeout" parameter (long polling) stays in params
-        r = requests.post(f"{self.base}/{method}", data=params, files=files, timeout=http_timeout)
+        # a dropped connection (e.g. "Connection reset by peer" during the TLS handshake) means the
+        # request never reached Telegram, so it is safe to try again; timeouts are not retried
+        # (the upload may have gone through and a retry would send the video twice)
+        import time
+        for attempt in range(4):
+            try:
+                for f in (files or {}).values():
+                    fh = f[1] if isinstance(f, tuple) else f
+                    if hasattr(fh, "seek"): fh.seek(0)
+                r = requests.post(f"{self.base}/{method}", data=params, files=files, timeout=http_timeout)
+                break
+            except requests.exceptions.ConnectionError as e:
+                if isinstance(e, requests.exceptions.Timeout) or attempt == 3:
+                    raise
+                print(f"telegram {method}: bağlantı koptu ({e.__class__.__name__}), {5 * (attempt + 1)} sn sonra tekrar", flush=True)
+                time.sleep(5 * (attempt + 1))
         j = r.json()
         if not j.get("ok"):
             raise RuntimeError(f"telegram {method}: {j}")

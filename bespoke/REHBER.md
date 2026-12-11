@@ -49,5 +49,9 @@ Bir adım başarısız olursa şablon video devreye girer (`python3 bespoke/gond
 - uzay → yörüngeler, ölçekli küreler; hız → yarış pisti; zaman → saat / zaman çizgisi.
 Kıyas için tanıdık bir ölçek ekle (Eyfel Kulesi, futbol sahası, Türkiye'nin yüzölçümü, İstanbul nüfusu...).
 Her gün farklı bir renk dünyası ve kamera hareketi seç; son birkaç günün `bespoke/gunluk/` betiklerine bakıp tekrar etme.
-Ses: sakin bir zemin (`ambient_bed`) ya da şablon müziği (`beat_bed`) + sahneye uygun efektler
-(varışta `ping`, geçişte `whoosh`, kart açılırken `pop`), konuşmanın altında kısılır.
+Ses: arka planda **her zaman hafif bir müzik** olmalı: `soft_music(total)` (yumuşak piyano arpejleri, bas, hafif hi-hat;
+istersen akorları/temposu konuya göre değiştir) ya da şablon müziği (`beat_bed`). İstersen altına çok kısık bir
+`ambient_bed` ekle (×0,3). Sadece uğultu/drone yetmez. Üstüne sahneye uygun efektler (varışta `ping`, geçişte
+`whoosh`, kart açılırken `pop`); hepsi konuşmanın altında kısılır.
+Telaffuz: yerelde render'dan sonra seslendirmeyi kontrol et; espeak'in yanlış okuduğu kelimeler (yanlış vurgu,
+yutulan son hece; ör. Ankara, Gaziantep) için `src/voice.py` içindeki `PHONEMES` sözlüğüne kalıcı düzeltme ekle.

@@ -14,11 +14,17 @@ import numpy as np
 
 from .tts_text import clean
 
-SPEED = float(os.environ.get("VOICE_SPEED", "1.05"))
+SPEED = float(os.environ.get("VOICE_SPEED", "1.0"))
 
 # word (lower case, no punctuation) -> phonemes; "ˈ" marks the stressed syllable, "ː" a long vowel
 PHONEMES = {
     "katil": "kˈaːtil",
+    # place names: espeak stresses the wrong syllable, and swallows the last "ra" of Ankara
+    "ankara": "ˈankaraː", "gaziantep": "ɡaziˈantɛp", "çankaya": "tʃˈankaja", "keçiören": "ketʃiˈœɾen",
+    # common words read with final-syllable stress / a closed "e" (espeak opens "en" to "æn")
+    "sırada": "sɯɾadˈa", "ilçe": "iltʃˈe", "ilçede": "iltʃedˈe", "en": "ˈen", "etmeyi": "ɛtmejˈi",
+    # present continuous: the stress belongs on -yor
+    "yaşıyorsun": "jaʃɯjˈɔrsʊn", "bırakıyor": "bɯɾakɯjˈɔr",
 }
 
 # words that are always read in English (lower case). Avoid words that also exist in Turkish ("bay", "park").

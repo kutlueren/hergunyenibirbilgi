@@ -138,6 +138,37 @@ def add_sound(bed, start, sig, sr=44100):
     s = int(start * sr); e = min(len(bed), s + len(sig))
     if s < len(bed): bed[s:e] += sig[:e - s]
 
+def soft_music(total, sr=44100, bpm=84):
+    """Light background music (use it in every bespoke video, see REHBER.md): warm: electric-piano arpeggios over Fmaj7 - Dm7 - Bbmaj7 - C,
+    a soft bass note per bar and quiet hi-hat ticks. No heavy kick, sits easily under the voice."""
+    n = int((total + 1) * sr); out = np.zeros(n)
+    beat = 60 / bpm; bar = 4 * beat; e8 = beat / 2
+    prog_ = [(87.31, [174.6, 220.0, 261.6, 329.6]), (73.42, [146.8, 174.6, 220.0, 261.6]),
+             (58.27, [116.5, 146.8, 174.6, 220.0]), (65.41, [130.8, 164.8, 196.0, 246.9])]
+    def tone(f, dur, amp, dec):
+        x = np.arange(int(dur * sr)) / sr
+        w = np.sin(2 * np.pi * f * x) + 0.35 * np.sin(4 * np.pi * f * x) * np.exp(-x / 0.25) + 0.1 * np.sin(6 * np.pi * f * x)
+        return amp * w * np.exp(-x / dec) * np.minimum(1, x / 0.006)
+    pattern = [0, 2, 1, 3, 2, 1, 3, 2]                 # arpeggio order within the chord (8 eighths)
+    rng = np.random.default_rng(4)
+    for bi in range(int(total / bar) + 1):
+        root, ch = prog_[bi % 4]; t0 = bi * bar
+        add_sound(out, t0, tone(root, bar, 0.16, 1.4))                     # bass
+        for f in ch:                                                        # soft pad
+            add_sound(out, t0, tone(f, bar, 0.018, 2.2))
+        for k, idx in enumerate(pattern):                                   # arpeggio, one octave up
+            f = ch[idx] * 2
+            add_sound(out, t0 + k * e8 + rng.uniform(0, 0.012), tone(f, 0.9, 0.05 if k % 2 == 0 else 0.035, 0.35))
+        for k in range(8):                                                  # hi-hat
+            hs = int((t0 + k * e8) * sr); he = min(n, hs + int(0.04 * sr))
+            if hs < n:
+                x = np.arange(he - hs) / sr
+                out[hs:he] += (0.025 if k % 2 else 0.012) * rng.standard_normal(he - hs) * np.exp(-x / 0.012)
+    t = np.arange(n) / sr
+    out *= np.minimum(1, t / 1.5)                                           # gentle fade-in
+    return out
+
+
 def ping(sr=44100, f=1180):
     pt = np.arange(int(1.6 * sr)) / sr
     return 0.30 * np.sin(2 * np.pi * f * pt) * np.exp(-pt / 0.18) + \
