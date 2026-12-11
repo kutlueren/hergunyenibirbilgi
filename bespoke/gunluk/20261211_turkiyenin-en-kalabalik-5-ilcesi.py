@@ -34,6 +34,16 @@ CARD_BG = (24, 16, 48)
 PAN = 520                                           # hook camera starts this many px above the city
 FILL = 2.6
 
+# Pronunciation fixes for this topic (espeak puts the stress on the wrong syllable / opens "e" to "æ").
+# Only the phonemes change; the narration text in the topic file stays as it is.
+import src.voice as _voice
+_voice.PHONEMES.update({
+    "gaziantep": "ɡaziˈantɛp", "çankaya": "tʃˈankaja", "keçiören": "ketʃiˈœɾen",
+    "sırada": "sɯɾadˈa", "ilçe": "iltʃˈe", "ilçede": "iltʃedˈe", "en": "ˈen",
+    "yaşıyorsun": "jaʃɯjˈɔrsʊn", "bırakıyor": "bɯɾakɯjˈɔr", "etmeyi": "ɛtmejˈi",
+})
+_voice.SPEED = 1.0                                  # a touch slower than the default 1.05: clearer names
+
 tl = Timeline(topic, OUT, extra={"hook": 0.5, f"m{N-1}": 1.4})
 scenes, TOTAL = tl.scenes, tl.total
 
