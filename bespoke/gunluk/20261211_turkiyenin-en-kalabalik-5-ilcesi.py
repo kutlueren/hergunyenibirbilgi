@@ -39,7 +39,7 @@ FILL = 2.6
 import src.voice as _voice
 _voice.PHONEMES.update({
     "gaziantep": "ɡaziˈantɛp", "çankaya": "tʃˈankaja", "keçiören": "ketʃiˈœɾen",
-    "sırada": "sɯɾadˈa", "ilçe": "iltʃˈe", "ilçede": "iltʃedˈe", "en": "ˈen",
+    "sırada": "sɯɾadˈa", "ankara": "ˈankaraː", "ilçe": "iltʃˈe", "ilçede": "iltʃedˈe", "en": "ˈen",
     "yaşıyorsun": "jaʃɯjˈɔrsʊn", "bırakıyor": "bɯɾakɯjˈɔr", "etmeyi": "ɛtmejˈi",
 })
 _voice.SPEED = 1.0                                  # a touch slower than the default 1.05: clearer names
