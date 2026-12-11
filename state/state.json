@@ -173,6 +173,12 @@
    "date": "2026-12-10T10:01:23+00:00",
    "ig_media_id": "17983895108917984",
    "permalink": "https://www.instagram.com/reel/Dgw5Li6IbmT/"
+  },
+  {
+   "id": "turkiyenin-en-kalabalik-5-ilcesi",
+   "date": "2026-12-11T12:46:13+00:00",
+   "ig_media_id": "18123395369045903",
+   "permalink": "https://www.instagram.com/reel/Dgzwy-NhBE7/"
   }
  ],
  "rejected": [
@@ -181,16 +187,8 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": {
-  "key": "20261211",
-  "topic_id": "turkiyenin-en-kalabalik-5-ilcesi",
-  "file_id": "BAACAgIAAxkDAANxaxvwdRqujYmewn1HO_dKYbPhG5UAAnukAALpxeBI4R-qqdGuRos9BA",
-  "message_id": 113,
-  "caption": "Türkiye'nin en kalabalık 5 ilçesi 🏙️ 1 numara, nüfusuyla 57 ili geride bırakıyor! Sence hangisi? 👇\n\n#türkiye #nüfus #tüik #şehir #bilgi #reels #keşfet",
-  "theme": "özel",
-  "created": "2026-12-11T12:45:42+00:00"
- },
- "tg_offset": 518928506,
+ "pending": null,
+ "tg_offset": 518928507,
  "last_daily": "20261211",
  "last_theme": "mercan"
 }
