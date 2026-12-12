@@ -179,6 +179,12 @@
    "date": "2026-12-11T12:46:13+00:00",
    "ig_media_id": "18123395369045903",
    "permalink": "https://www.instagram.com/reel/Dgzwy-NhBE7/"
+  },
+  {
+   "id": "dunyanin-en-yuksek-5-heykeli",
+   "date": "2026-12-12T10:05:40+00:00",
+   "ig_media_id": "18033706448915075",
+   "permalink": "https://www.instagram.com/reel/Dg2DOInBtxc/"
   }
  ],
  "rejected": [
@@ -187,16 +193,8 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": {
-  "key": "20261212",
-  "topic_id": "dunyanin-en-yuksek-5-heykeli",
-  "file_id": "BAACAgIAAxkDAAN0ax0cHaqjn0pr-vsiq_5JGcQVpJMAAoCpAALpxehIG2VQU9Ew55U9BA",
-  "message_id": 116,
-  "caption": "Dünyanın en yüksek 5 heykeli 🗿 1 numara Özgürlük Heykeli'nin neredeyse 4 katı! Sence hangisi? 👇\n\n#heykel #anıt #dünya #mimari #bilgi #reels #keşfet",
-  "theme": "özel",
-  "created": "2026-12-12T10:04:13+00:00"
- },
- "tg_offset": 518928507,
+ "pending": null,
+ "tg_offset": 518928508,
  "last_daily": "20261212",
  "last_theme": "mercan"
 }
