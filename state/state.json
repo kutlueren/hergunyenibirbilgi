@@ -187,8 +187,16 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": null,
+ "pending": {
+  "key": "20261212",
+  "topic_id": "dunyanin-en-yuksek-5-heykeli",
+  "file_id": "BAACAgIAAxkDAAN0ax0cHaqjn0pr-vsiq_5JGcQVpJMAAoCpAALpxehIG2VQU9Ew55U9BA",
+  "message_id": 116,
+  "caption": "Dünyanın en yüksek 5 heykeli 🗿 1 numara Özgürlük Heykeli'nin neredeyse 4 katı! Sence hangisi? 👇\n\n#heykel #anıt #dünya #mimari #bilgi #reels #keşfet",
+  "theme": "özel",
+  "created": "2026-12-12T10:04:13+00:00"
+ },
  "tg_offset": 518928507,
- "last_daily": "20261211",
+ "last_daily": "20261212",
  "last_theme": "mercan"
 }
