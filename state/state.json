@@ -193,8 +193,16 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": null,
+ "pending": {
+  "key": "20261213",
+  "topic_id": "gezegenlerde-en-uzun-yil",
+  "file_id": "BAACAgIAAxkDAAN3ax5sB3zJIfBGd4XTtdyNB4E5g4MAAomvAAIzN_FIKSOasEHaXtc9BA",
+  "message_id": 119,
+  "caption": "Bir yılı en uzun süren 5 gezegen 🪐 1 numara keşfedildiğinden beri Güneş'i ancak 1 kez dolandı! Sence hangisi? 👇\n\n#uzay #gezegen #astronomi #güneşsistemi #bilgi #reels #keşfet",
+  "theme": "özel",
+  "created": "2026-12-13T09:57:28+00:00"
+ },
  "tg_offset": 518928508,
- "last_daily": "20261212",
+ "last_daily": "20261213",
  "last_theme": "mercan"
 }
