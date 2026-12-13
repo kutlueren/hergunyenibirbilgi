@@ -185,6 +185,12 @@
    "date": "2026-12-12T10:05:40+00:00",
    "ig_media_id": "18033706448915075",
    "permalink": "https://www.instagram.com/reel/Dg2DOInBtxc/"
+  },
+  {
+   "id": "gezegenlerde-en-uzun-yil",
+   "date": "2026-12-13T11:45:26+00:00",
+   "ig_media_id": "17948967828370240",
+   "permalink": "https://www.instagram.com/reel/Dg4zbY4tIik/"
   }
  ],
  "rejected": [
@@ -193,16 +199,8 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": {
-  "key": "20261213",
-  "topic_id": "gezegenlerde-en-uzun-yil",
-  "file_id": "BAACAgIAAxkDAAN3ax5sB3zJIfBGd4XTtdyNB4E5g4MAAomvAAIzN_FIKSOasEHaXtc9BA",
-  "message_id": 119,
-  "caption": "Bir yılı en uzun süren 5 gezegen 🪐 1 numara keşfedildiğinden beri Güneş'i ancak 1 kez dolandı! Sence hangisi? 👇\n\n#uzay #gezegen #astronomi #güneşsistemi #bilgi #reels #keşfet",
-  "theme": "özel",
-  "created": "2026-12-13T09:57:28+00:00"
- },
- "tg_offset": 518928508,
+ "pending": null,
+ "tg_offset": 518928509,
  "last_daily": "20261213",
  "last_theme": "mercan"
 }
