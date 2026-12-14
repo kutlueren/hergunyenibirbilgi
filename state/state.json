@@ -191,6 +191,12 @@
    "date": "2026-12-13T11:45:26+00:00",
    "ig_media_id": "17948967828370240",
    "permalink": "https://www.instagram.com/reel/Dg4zbY4tIik/"
+  },
+  {
+   "id": "dunyanin-en-uzun-4-demiryolu-tuneli",
+   "date": "2026-12-14T14:12:01+00:00",
+   "ig_media_id": "17876431689645601",
+   "permalink": "https://www.instagram.com/reel/Dg7o7-1BL07/"
   }
  ],
  "rejected": [
@@ -199,16 +205,8 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": {
-  "key": "20261214",
-  "topic_id": "dunyanin-en-uzun-4-demiryolu-tuneli",
-  "file_id": "BAACAgIAAxkDAAOGax_4tbY2ek5kaxKgFvAqh78KFhIAAlutAALnRQFJF2SA7SKlYvI9BA",
-  "message_id": 134,
-  "caption": "Dünyanın en uzun 4 tren tüneli 🚄 50 km'yi aşan sadece 4 tünel var! Sence 1 numara hangisi? 👇\n\n#tünel #tren #mühendislik #dünya #bilgi #reels #keşfet",
-  "theme": "özel",
-  "created": "2026-12-14T14:09:57+00:00"
- },
- "tg_offset": 518928514,
+ "pending": null,
+ "tg_offset": 518928515,
  "last_daily": "20261214",
  "last_theme": "mercan"
 }
