@@ -202,7 +202,7 @@ def encode(frame_fn, total, audio_wav, out_mp4):
     """frame_fn(t) -> RGB PIL image 1080x1920. Writes to a temp .mp4 and renames when ffmpeg succeeds."""
     tmp = out_mp4[:-4] + ".tmp.mp4"
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
-                          "-r", str(FPS), "-i", "-", "-i", audio_wav, "-c:v", "libx264", "-crf", "20", "-preset", "veryfast",
+                          "-r", str(FPS), "-i", "-", "-i", audio_wav, "-c:v", "libx264", "-crf", "20", "-maxrate", "2800k", "-bufsize", "5600k", "-preset", "veryfast",
                           "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest", tmp],
                          stdin=subprocess.PIPE)
     for n in range(int(total * FPS)):

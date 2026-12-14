@@ -80,6 +80,28 @@ def check_video(path):
     return None
 
 
+TG_MAX = 19 * 1024 * 1024   # Telegram bots cannot download files over 20 MB (getFile), approve.py needs that
+
+
+def fit_for_telegram(path):
+    """Re-encodes the video with a capped bitrate when it is too big to be downloaded back from Telegram."""
+    if os.path.getsize(path) <= TG_MAX:
+        return path
+    dur = float(json.loads(subprocess.run(["ffprobe", "-v", "error", "-print_format", "json", "-show_format", path],
+                                          check=True, capture_output=True).stdout)["format"]["duration"])
+    for budget in (17.5, 15.0, 12.0):                     # MB, retried smaller if the encoder overshoots
+        vk = int(budget * 8 * 1024 / dur - 192)          # kbit/s left for the picture
+        tmp = path[:-4] + ".kucuk.mp4"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-c:v", "libx264", "-preset", "medium",
+                        "-b:v", f"{vk}k", "-maxrate", f"{vk}k", "-bufsize", f"{2 * vk}k", "-pix_fmt", "yuv420p",
+                        "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", tmp], check=True, timeout=1200)
+        print(f"Telegram için küçültüldü: {os.path.getsize(path) / 2**20:.1f} MB -> {os.path.getsize(tmp) / 2**20:.1f} MB", flush=True)
+        if os.path.getsize(tmp) <= TG_MAX:
+            os.replace(tmp, path)
+            return path
+    raise RuntimeError("video Telegram sınırının (20 MB) altına indirilemedi")
+
+
 SEND_WINDOW = (dt.time(12, 35), dt.time(14, 30))  # Berlin saati; zamanlanmış çalışma sadece son yedek
 
 
@@ -142,6 +164,7 @@ def main():
     if sp:
         msg += "\n\n⚠️ Cevabı erken veren yerler (açıklama/hashtag'den otomatik çıkarıldı; videodakileri kontrol et):\n" + \
                "\n".join(f"• {w}: {txt}" for w, txt in sp)
+    fit_for_telegram(os.path.join(work, "video.mp4"))
     res = tg.send_video_for_approval(os.path.join(work, "video.mp4"), msg, key)
     s["pending"] = {"key": key, "topic_id": topic["id"], "file_id": res["video"]["file_id"],
                     "message_id": res["message_id"], "caption": cap, "theme": theme,
