@@ -247,8 +247,90 @@ def test_approve_survives_connection_drop():
     print("approve survives connection drop ok")
 
 
+def test_youtube():
+    """✅ publishes to Instagram and YouTube Shorts; a YouTube failure gets its own retry button,
+    an Instagram failure puts ✅ back without uploading to YouTube twice."""
+    from src import approve, youtube
+    # 1) the upload itself (token -> resumable session -> PUT)
+    os.environ.update(YT_CLIENT_ID="cid", YT_CLIENT_SECRET="sec", YT_REFRESH_TOKEN="rt")
+    f = tempfile.NamedTemporaryFile(suffix=".mp4", delete=False); f.write(b"\x00" * 100); f.close()
+    with responses.RequestsMock(assert_all_requests_are_fired=True) as rs:
+        rs.add(responses.POST, youtube.TOKEN_URL, json={"access_token": "AT"},
+               match=[responses.matchers.urlencoded_params_matcher({"client_id": "cid", "client_secret": "sec",
+                      "refresh_token": "rt", "grant_type": "refresh_token"})])
+        rs.add(responses.POST, re.compile(re.escape(youtube.UPLOAD_URL) + r"\?uploadType=resumable.*"),
+               headers={"Location": "https://upload.example/session1"},
+               match=[responses.matchers.header_matcher({"Authorization": "Bearer AT", "X-Upload-Content-Length": "100"}, strict_match=False)])
+        rs.add(responses.PUT, "https://upload.example/session1", json={"id": "VID1"})
+        assert youtube.upload(f.name, "Başlık #Shorts", "açıklama", ["#bilgi"]) == ("VID1", "https://youtube.com/shorts/VID1")
+        meta = json.loads(rs.calls[1].request.body)
+        assert meta["status"]["privacyStatus"] == "public" and meta["snippet"]["tags"] == ["bilgi"], meta
+    os.unlink(f.name)
+    t = youtube.title_from_caption("Dünyanın en derin 5 gölü 🌊 1 numara dünyadaki tatlı suyun beşte birini tutuyor! Sence?", "x")
+    assert t == "Dünyanın en derin 5 gölü #Shorts", t
+    assert len(youtube.title_from_caption("a " * 120, "x")) <= 100
+
+    # 2) the approval flow
+    class TG:
+        chat_id = "42"
+        def __init__(self): self.msgs, self.kbs = [], []
+        def answer_callback(self, *a): pass
+        def clear_buttons(self, *a): pass
+        def send_video_buttons(self, *a): self.msgs.append("BUTTONS_BACK")
+        def download(self, fid): return b"video"
+        def send_message(self, text, **kw):
+            self.msgs.append(text)
+            if "reply_markup" in kw: self.kbs.append(json.loads(kw["reply_markup"]))
+    real = (approve.publish_reel, approve.hosting.publish, approve.hosting.cleanup, youtube.upload)
+    approve.hosting.cleanup = lambda: None
+    approve.hosting.publish = lambda b, n: "u"
+    def cb(data, uid=1):
+        return {"update_id": uid, "callback_query": {"id": "c", "from": {"id": 42}, "data": data, "message": {"chat": {"id": 42}}}}
+    pend = lambda: {"key": "K", "topic_id": "turkiyenin-en-buyuk-10-golu", "file_id": "F", "message_id": 3,
+                    "caption": "Türkiye'nin en büyük 10 gölü 🤔 Sence 1 numara hangisi?"}
+    try:
+        # both work
+        approve.publish_reel = lambda v, c, public_url_fn: ("M1", "https://instagram.com/reel/A")
+        ups = []
+        youtube.upload = lambda path, title, desc, tags=(): (ups.append(title), ("Y1", "https://youtube.com/shorts/Y1"))[1]
+        st = {"pending": pend(), "published": [], "rejected": []}; tg = TG()
+        approve.handle(tg, st, cb("ok|K"))
+        assert st["pending"] is None and st["published"][0]["youtube"].endswith("Y1"), st
+        assert ups == ["Türkiye'nin en büyük 10 gölü #Shorts"], ups
+        assert "YouTube Shorts" in tg.msgs[-1]
+        # YouTube fails -> Instagram still done, retry button, retry works
+        youtube.upload = lambda *a, **k: (_ for _ in ()).throw(RuntimeError("quota"))
+        st = {"pending": pend(), "published": [], "rejected": []}; tg = TG()
+        approve.handle(tg, st, cb("ok|K"))
+        assert st["pending"] is None and "youtube" not in st["published"][0] and st["yt_retry"]["key"] == "K"
+        assert tg.kbs and tg.kbs[-1]["inline_keyboard"][0][0]["callback_data"] == "yt|K"
+        youtube.upload = lambda *a, **k: ("Y2", "https://youtube.com/shorts/Y2")
+        approve.handle(tg, st, cb("yt|K", 2))
+        assert st["published"][0]["youtube"].endswith("Y2") and st["yt_retry"] is None, st
+        # Instagram fails, YouTube ok -> buttons back; second ✅ must not upload to YouTube again
+        approve.publish_reel = lambda *a, **k: (_ for _ in ()).throw(RuntimeError("ig down"))
+        ups.clear()
+        youtube.upload = lambda path, title, desc, tags=(): (ups.append(1), ("Y3", "https://youtube.com/shorts/Y3"))[1]
+        st = {"pending": pend(), "published": [], "rejected": []}; tg = TG()
+        approve.handle(tg, st, cb("ok|K"))
+        assert st["pending"] and st["pending"]["youtube"].endswith("Y3") and "BUTTONS_BACK" in tg.msgs
+        approve.publish_reel = lambda v, c, public_url_fn: ("M4", "https://instagram.com/reel/D")
+        approve.handle(tg, st, cb("ok|K", 2))
+        assert ups == [1] and st["published"][0]["youtube"].endswith("Y3") and st["published"][0]["ig_media_id"] == "M4", st
+        # YouTube not configured -> Instagram only
+        for k_ in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"): os.environ.pop(k_)
+        st = {"pending": pend(), "published": [], "rejected": []}; tg = TG()
+        approve.handle(tg, st, cb("ok|K"))
+        assert "youtube" not in st["published"][0] and "YouTube" not in " ".join(tg.msgs)
+    finally:
+        approve.publish_reel, approve.hosting.publish, approve.hosting.cleanup, youtube.upload = real
+        for k_ in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"): os.environ.pop(k_, None)
+    print("youtube ok")
+
+
 if __name__ == "__main__":
     test_no_spoilers()
+    test_youtube()
     test_approve_survives_connection_drop()
     test_ozel()
     run()
