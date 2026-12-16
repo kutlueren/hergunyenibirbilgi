@@ -211,8 +211,16 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": null,
+ "pending": {
+  "key": "20261216",
+  "topic_id": "avrupanin-en-uzun-5-nehri",
+  "file_id": "BAACAgIAAxkDAAOMayJgqvjfPaCyqtoMB6_2YtXxL1oAAsmpAALuwRhJL7CyWAQLudM9BA",
+  "message_id": 140,
+  "caption": "Avrupa'nın en uzun 5 nehri 🏞️ 1 numara baştan sona tek bir ülkeden akıyor! Sence hangisi? 👇\n\n#avrupa #nehir #doğa #coğrafya #bilgi #reels #keşfet",
+  "theme": "özel",
+  "created": "2026-12-16T09:58:04+00:00"
+ },
  "tg_offset": 518928516,
- "last_daily": "20261215",
+ "last_daily": "20261216",
  "last_theme": "mercan"
 }
