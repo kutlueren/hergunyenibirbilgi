@@ -203,6 +203,12 @@
    "date": "2026-12-15T10:54:26+00:00",
    "ig_media_id": "18104369387451715",
    "permalink": "https://www.instagram.com/reel/Dg93HNJhbpd/"
+  },
+  {
+   "id": "avrupanin-en-uzun-5-nehri",
+   "date": "2026-12-16T14:33:05+00:00",
+   "ig_media_id": "18139975645675391",
+   "permalink": "https://www.instagram.com/reel/DhA1Ah8KYiY/"
   }
  ],
  "rejected": [
@@ -211,16 +217,8 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": {
-  "key": "20261216",
-  "topic_id": "avrupanin-en-uzun-5-nehri",
-  "file_id": "BAACAgIAAxkDAAOMayJgqvjfPaCyqtoMB6_2YtXxL1oAAsmpAALuwRhJL7CyWAQLudM9BA",
-  "message_id": 140,
-  "caption": "Avrupa'nın en uzun 5 nehri 🏞️ 1 numara baştan sona tek bir ülkeden akıyor! Sence hangisi? 👇\n\n#avrupa #nehir #doğa #coğrafya #bilgi #reels #keşfet",
-  "theme": "özel",
-  "created": "2026-12-16T09:58:04+00:00"
- },
- "tg_offset": 518928516,
+ "pending": null,
+ "tg_offset": 518928517,
  "last_daily": "20261216",
  "last_theme": "mercan"
 }
