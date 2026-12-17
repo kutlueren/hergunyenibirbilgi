@@ -209,6 +209,12 @@
    "date": "2026-12-16T14:33:05+00:00",
    "ig_media_id": "18139975645675391",
    "permalink": "https://www.instagram.com/reel/DhA1Ah8KYiY/"
+  },
+  {
+   "id": "dunyanin-en-buyuk-5-stadyumu",
+   "date": "2026-12-17T12:26:44+00:00",
+   "ig_media_id": "18126531757942077",
+   "permalink": "https://www.instagram.com/reel/DhDLSF0zO81/"
   }
  ],
  "rejected": [
@@ -217,16 +223,8 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": {
-  "key": "20261217",
-  "topic_id": "dunyanin-en-buyuk-5-stadyumu",
-  "file_id": "BAACAgIAAxkDAAOPayOyZH7fL2uHv0ngCW3Ve9WYYLoAAl-tAALuwSBJwF26vjje1AY9BA",
-  "message_id": 143,
-  "caption": "Dünyanın en büyük 5 stadyumu 🏟️ 1 numara futbol değil, kriket stadyumu! Sence hangisi? 👇\n\n#stadyum #spor #futbol #dünya #bilgi #reels #keşfet",
-  "theme": "özel",
-  "created": "2026-12-17T09:59:00+00:00"
- },
- "tg_offset": 518928517,
+ "pending": null,
+ "tg_offset": 518928518,
  "last_daily": "20261217",
  "last_theme": "mercan"
 }
