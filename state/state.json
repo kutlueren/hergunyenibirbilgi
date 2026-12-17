@@ -217,8 +217,16 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": null,
+ "pending": {
+  "key": "20261217",
+  "topic_id": "dunyanin-en-buyuk-5-stadyumu",
+  "file_id": "BAACAgIAAxkDAAOPayOyZH7fL2uHv0ngCW3Ve9WYYLoAAl-tAALuwSBJwF26vjje1AY9BA",
+  "message_id": 143,
+  "caption": "Dünyanın en büyük 5 stadyumu 🏟️ 1 numara futbol değil, kriket stadyumu! Sence hangisi? 👇\n\n#stadyum #spor #futbol #dünya #bilgi #reels #keşfet",
+  "theme": "özel",
+  "created": "2026-12-17T09:59:00+00:00"
+ },
  "tg_offset": 518928517,
- "last_daily": "20261216",
+ "last_daily": "20261217",
  "last_theme": "mercan"
 }
