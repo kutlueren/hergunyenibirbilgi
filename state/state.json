@@ -215,6 +215,12 @@
    "date": "2026-12-17T12:26:44+00:00",
    "ig_media_id": "18126531757942077",
    "permalink": "https://www.instagram.com/reel/DhDLSF0zO81/"
+  },
+  {
+   "id": "turkiyenin-en-buyuk-5-baraj-golu",
+   "date": "2026-12-18T10:40:44+00:00",
+   "ig_media_id": "18122143667035089",
+   "permalink": "https://www.instagram.com/reel/DhFj7yfQvAs/"
   }
  ],
  "rejected": [
@@ -223,16 +229,8 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": {
-  "key": "20261218",
-  "topic_id": "turkiyenin-en-buyuk-5-baraj-golu",
-  "file_id": "BAACAgIAAxkDAAOTayUEF8WCipYggI1fFomYKSjvBw4AAoumAAIdxShJ0olO9dbg7IQ9BA",
-  "message_id": 147,
-  "caption": "Türkiye'nin en büyük 5 baraj gölü 💧 1 numara, doğal göller dahil Türkiye'nin en büyük 3. gölü! Sence hangisi? 👇\n\n#türkiye #baraj #göl #coğrafya #bilgi #reels #keşfet",
-  "theme": "özel",
-  "created": "2026-12-18T09:59:51+00:00"
- },
- "tg_offset": 518928518,
+ "pending": null,
+ "tg_offset": 518928519,
  "last_daily": "20261218",
  "last_theme": "mercan"
 }
