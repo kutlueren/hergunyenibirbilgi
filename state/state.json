@@ -221,6 +221,12 @@
    "date": "2026-12-18T10:40:44+00:00",
    "ig_media_id": "18122143667035089",
    "permalink": "https://www.instagram.com/reel/DhFj7yfQvAs/"
+  },
+  {
+   "id": "alplerin-en-yuksek-5-dagi",
+   "date": "2026-12-19T10:33:07+00:00",
+   "ig_media_id": "18143332354709786",
+   "permalink": "https://www.instagram.com/reel/DhIH2S7syDd/"
   }
  ],
  "rejected": [
@@ -229,16 +235,8 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": {
-  "key": "20261219",
-  "topic_id": "alplerin-en-yuksek-5-dagi",
-  "file_id": "BAACAgIAAxkDAAOXayZXqPJ-SYM_4JV0Lm_HkGb5B6IAAvGsAAKkPTFJ-n8hejjTWN09BA",
-  "message_id": 151,
-  "caption": "Alplerin en yüksek 5 dağı 🏔️ 1 numaranın zirvesi her yıl boyu değişiyor! Sence hangisi? 👇\n\n#alpler #dağ #avrupa #doğa #bilgi #reels #keşfet",
-  "theme": "özel",
-  "created": "2026-12-19T10:08:41+00:00"
- },
- "tg_offset": 518928519,
+ "pending": null,
+ "tg_offset": 518928520,
  "last_daily": "20261219",
  "last_theme": "mercan"
 }
