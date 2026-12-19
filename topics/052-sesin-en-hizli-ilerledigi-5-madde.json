@@ -1,0 +1,91 @@
+{
+ "id": "sesin-en-hizli-ilerledigi-5-madde",
+ "baslik": [
+  "SESİN",
+  "EN HIZLI İLERLEDİĞİ",
+  "MADDE"
+ ],
+ "kanca": [
+  "Ses 1 numarada, havadakinden",
+  "35 KAT hızlı gidiyor!"
+ ],
+ "kanca_seslendirme": "Sesin en hızlı ilerlediği beş madde! Ses bir numarada, havadakinden otuz beş kat hızlı gidiyor.",
+ "birim": "m/s",
+ "gorsel": "cubuk",
+ "maddeler": [
+  {
+   "sira": 5,
+   "ad": "Hava",
+   "deger": 343,
+   "yer": "20 °C",
+   "bilgi": [
+    "Bir km'yi",
+    "3 saniyede gider"
+   ],
+   "seslendirme": "Beşinci sırada, Hava. Ses bir kilometreyi yaklaşık üç saniyede gidiyor.",
+   "foto": null
+  },
+  {
+   "sira": 4,
+   "ad": "Su",
+   "deger": 1480,
+   "yer": "20 °C",
+   "bilgi": [
+    "Balinalar bu yüzden",
+    "çok uzaktan duyuşur"
+   ],
+   "seslendirme": "Dördüncü, Su. Balinalar bu yüzden kilometrelerce uzaktan birbirini duyabiliyor.",
+   "foto": null
+  },
+  {
+   "sira": 3,
+   "ad": "Buz",
+   "deger": 3900,
+   "yer": "Donmuş su",
+   "bilgi": [
+    "Su donunca ses",
+    "2,5 kat hızlanıyor"
+   ],
+   "seslendirme": "Üçüncü, Buz. Su donunca ses iki buçuk kat hızlanıyor.",
+   "foto": null
+  },
+  {
+   "sira": 2,
+   "ad": "Çelik",
+   "deger": 5960,
+   "yer": "Metal",
+   "bilgi": [
+    "Raydan gelen tren sesi",
+    "havadan önce ulaşır"
+   ],
+   "seslendirme": "İkinci, Çelik. Tren sesi raydan, havadan önce ulaşır.",
+   "foto": null
+  },
+  {
+   "sira": 1,
+   "ad": "Elmas",
+   "deger": 12000,
+   "yer": "En sert doğal madde",
+   "bilgi": [
+    "Saniyede 12 kilometre!",
+    ""
+   ],
+   "seslendirme": "Ve bir numara, Elmas! Ses burada saniyede on iki kilometre gidiyor.",
+   "foto": null
+  }
+ ],
+ "kapanis_ust": "Sen bunu",
+ "kapanis_vurgu": "biliyor muydun?",
+ "kapanis_seslendirme": "Sen bunu biliyor muydun? Yorumlara yaz, ve takip etmeyi unutma!",
+ "aciklama": "Sesin en hızlı ilerlediği 5 madde 🔊 1 numarada havadakinden 35 kat hızlı! Sence hangisi? 👇",
+ "etiketler": [
+  "#bilim",
+  "#fizik",
+  "#ses",
+  "#ilginç",
+  "#bilgi",
+  "#reels",
+  "#keşfet"
+ ],
+ "notlar": "Yaklaşık değerler (boyuna dalga, oda sıcaklığı); kaynaklara göre küçük farklar olabilir."
+}

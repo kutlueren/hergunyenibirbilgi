@@ -1,0 +1,91 @@
+{
+ "id": "gokyuzunun-en-buyuk-5-takimyildizi",
+ "baslik": [
+  "GÖKYÜZÜNÜN",
+  "EN BÜYÜK",
+  "TAKIMYILDIZI"
+ ],
+ "kanca": [
+  "1 numara gökyüzünün",
+  "yüzde 3'ünü kaplıyor!"
+ ],
+ "kanca_seslendirme": "Gökyüzünün en büyük beş takımyıldızı! Bir numara, tüm gökyüzünün yüzde üçünü kaplıyor.",
+ "birim": "kare derece",
+ "gorsel": "daire",
+ "maddeler": [
+  {
+   "sira": 5,
+   "ad": "Herkül",
+   "deger": 1225,
+   "yer": "Kuzey gökyüzü",
+   "bilgi": [
+    "Adını mitolojik",
+    "kahramandan alıyor"
+   ],
+   "seslendirme": "Beşinci sırada, Herkül. Adını mitolojik kahramandan alıyor.",
+   "foto": null
+  },
+  {
+   "sira": 4,
+   "ad": "Balina",
+   "deger": 1231,
+   "yer": "Ekvator çevresi",
+   "bilgi": [
+    "Mitolojide bir",
+    "deniz canavarı"
+   ],
+   "seslendirme": "Dördüncü, Balina. Mitolojide bir deniz canavarı.",
+   "foto": null
+  },
+  {
+   "sira": 3,
+   "ad": "Büyükayı",
+   "deger": 1280,
+   "yer": "Kuzey gökyüzü",
+   "bilgi": [
+    "Yedi yıldızı 'Büyük",
+    "Kepçe'yi oluşturur"
+   ],
+   "seslendirme": "Üçüncü, Büyükayı. En parlak yedi yıldızı Büyük Kepçeyi oluşturuyor.",
+   "foto": null
+  },
+  {
+   "sira": 2,
+   "ad": "Başak",
+   "deger": 1294,
+   "yer": "Ekvator çevresi",
+   "bilgi": [
+    "Bir burç olarak",
+    "en büyüğü"
+   ],
+   "seslendirme": "İkinci, Başak. Burçlar arasında en büyüğü.",
+   "foto": null
+  },
+  {
+   "sira": 1,
+   "ad": "Suyılanı",
+   "deger": 1303,
+   "yer": "Güney gökyüzü",
+   "bilgi": [
+    "Bir uçtan diğerine",
+    "100 dereceden uzun"
+   ],
+   "seslendirme": "Ve bir numara, Suyılanı! Gökyüzünün en büyük takımyıldızı, bir uçtan öbür uca yüz dereceden uzun.",
+   "foto": null
+  }
+ ],
+ "kapanis_ust": "Sen bunu",
+ "kapanis_vurgu": "biliyor muydun?",
+ "kapanis_seslendirme": "Sen bunu biliyor muydun? Yorumlara yaz, ve takip etmeyi unutma!",
+ "aciklama": "Gökyüzünün en büyük 5 takımyıldızı ✨ 1 numara gökyüzünün %3'ünü kaplıyor! Sence hangisi? 👇",
+ "etiketler": [
+  "#uzay",
+  "#yıldız",
+  "#astronomi",
+  "#gökyüzü",
+  "#bilgi",
+  "#reels",
+  "#keşfet"
+ ],
+ "notlar": "IAU takımyıldız sınırları, alan kare derece cinsinden (tüm gök 41.253 kare derece)."
+}

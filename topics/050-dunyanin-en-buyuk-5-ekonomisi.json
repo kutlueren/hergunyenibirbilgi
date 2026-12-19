@@ -1,0 +1,91 @@
+{
+ "id": "dunyanin-en-buyuk-5-ekonomisi",
+ "baslik": [
+  "DÜNYANIN",
+  "EN BÜYÜK",
+  "EKONOMİSİ"
+ ],
+ "kanca": [
+  "1 numaranın ekonomisi,",
+  "3. sıradakinin 6 KATI!"
+ ],
+ "kanca_seslendirme": "Dünyanın en büyük beş ekonomisi! Bir numaranın ekonomisi, üçüncü sıradakinin altı katı.",
+ "birim": "trilyon $",
+ "gorsel": "cubuk",
+ "maddeler": [
+  {
+   "sira": 5,
+   "ad": "Hindistan",
+   "deger": 4.13,
+   "yer": "Asya",
+   "bilgi": [
+    "En hızlı büyüyen",
+    "büyük ekonomi"
+   ],
+   "seslendirme": "Beşinci sırada, Hindistan. En hızlı büyüyen büyük ekonomi.",
+   "foto": null
+  },
+  {
+   "sira": 4,
+   "ad": "Japonya",
+   "deger": 4.28,
+   "yer": "Asya",
+   "bilgi": [
+    "Yen'deki düşüşle",
+    "geriledi"
+   ],
+   "seslendirme": "Dördüncü, Japonya. Yendeki düşüşle sıralamada geriledi.",
+   "foto": null
+  },
+  {
+   "sira": 3,
+   "ad": "Almanya",
+   "deger": 5.01,
+   "yer": "Avrupa",
+   "bilgi": [
+    "Avrupa'nın en büyük",
+    "ekonomisi"
+   ],
+   "seslendirme": "Üçüncü, Almanya. Avrupa'nın en büyük ekonomisi.",
+   "foto": null
+  },
+  {
+   "sira": 2,
+   "ad": "Çin",
+   "deger": 19.4,
+   "yer": "Asya",
+   "bilgi": [
+    "Satın alma gücüne göre",
+    "ise dünyada birinci"
+   ],
+   "seslendirme": "İkinci, Çin. Satın alma gücüne göre ise birinci.",
+   "foto": null
+  },
+  {
+   "sira": 1,
+   "ad": "ABD",
+   "deger": 30.62,
+   "yer": "Kuzey Amerika",
+   "bilgi": [
+    "Dünya ekonomisinin",
+    "dörtte birinden fazlası"
+   ],
+   "seslendirme": "Ve bir numara, Amerika Birleşik Devletleri! Dünya ekonomisinin dörtte birinden fazlası.",
+   "foto": null
+  }
+ ],
+ "kapanis_ust": "Sen bunu",
+ "kapanis_vurgu": "biliyor muydun?",
+ "kapanis_seslendirme": "Sen bunu biliyor muydun? Yorumlara yaz, ve takip etmeyi unutma!",
+ "aciklama": "Dünyanın en büyük 5 ekonomisi 💰 1 numaranın ekonomisi 3. sıradakinin 6 katı! Sence hangisi? 👇",
+ "etiketler": [
+  "#ekonomi",
+  "#dünya",
+  "#para",
+  "#imf",
+  "#bilgi",
+  "#reels",
+  "#keşfet"
+ ],
+ "notlar": "IMF Dünya Ekonomik Görünüm, Ekim 2025: 2025 nominal GSYH (cari dolar)."
+}

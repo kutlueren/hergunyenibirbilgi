@@ -1,0 +1,91 @@
+{
+ "id": "gunes-isiginin-gezegenlere-ulasma-suresi",
+ "baslik": [
+  "GÜNEŞ IŞIĞININ",
+  "EN GEÇ ULAŞTIĞI",
+  "GEZEGEN"
+ ],
+ "kanca": [
+  "Güneş'in ışığı 1 numaraya",
+  "4 SAATTEN fazla sürede ulaşıyor!"
+ ],
+ "kanca_seslendirme": "Güneş ışığının en geç ulaştığı beş gezegen! Bir numaraya ışık dört saatten fazla sürede ulaşıyor.",
+ "birim": "dakika",
+ "gorsel": "cubuk",
+ "maddeler": [
+  {
+   "sira": 5,
+   "ad": "Mars",
+   "deger": 12.7,
+   "yer": "Kızıl gezegen",
+   "bilgi": [
+    "Dünya'ya göre",
+    "4,5 dakika daha geç"
+   ],
+   "seslendirme": "Beşinci sırada, Mars. Işık buraya Dünya'dan dört buçuk dakika daha geç varıyor.",
+   "foto": "Mars"
+  },
+  {
+   "sira": 4,
+   "ad": "Jüpiter",
+   "deger": 43.3,
+   "yer": "Gaz devi",
+   "bilgi": [
+    "Güneş ışığı burada",
+    "25 kat daha zayıf"
+   ],
+   "seslendirme": "Dördüncü, Jüpiter. Güneş ışığı burada yirmi beş kat daha zayıf.",
+   "foto": "Jupiter"
+  },
+  {
+   "sira": 3,
+   "ad": "Satürn",
+   "deger": 79.6,
+   "yer": "Gaz devi",
+   "bilgi": [
+    "Işık 1 saat",
+    "20 dakikada geliyor"
+   ],
+   "seslendirme": "Üçüncü, Satürn. Işık bir saat yirmi dakikada geliyor.",
+   "foto": "Saturn"
+  },
+  {
+   "sira": 2,
+   "ad": "Uranüs",
+   "deger": 159.4,
+   "yer": "Buz devi",
+   "bilgi": [
+    "Işık yolda",
+    "2,5 saatten fazla"
+   ],
+   "seslendirme": "İkinci, Uranüs. Işık yolda iki buçuk saatten fazla kalıyor.",
+   "foto": "Uranus"
+  },
+  {
+   "sira": 1,
+   "ad": "Neptün",
+   "deger": 251.0,
+   "yer": "Buz devi",
+   "bilgi": [
+    "4 saat 11 dakika:",
+    "bir maç süresinden uzun"
+   ],
+   "seslendirme": "Ve bir numara, Neptün! Işığın buraya varması dört saat on bir dakika sürüyor.",
+   "foto": "Neptune"
+  }
+ ],
+ "kapanis_ust": "Sen bunu",
+ "kapanis_vurgu": "biliyor muydun?",
+ "kapanis_seslendirme": "Sen bunu biliyor muydun? Yorumlara yaz, ve takip etmeyi unutma!",
+ "aciklama": "Güneş ışığının en geç ulaştığı 5 gezegen ☀️ 1 numaraya ışık 4 saatten fazla sürede ulaşıyor! Sence hangisi? 👇",
+ "etiketler": [
+  "#uzay",
+  "#gezegen",
+  "#astronomi",
+  "#ışık",
+  "#bilgi",
+  "#reels",
+  "#keşfet"
+ ],
+ "notlar": "Ortalama uzaklık / ışık hızı (NASA). Dünya'ya 8,3 dakika."
+}

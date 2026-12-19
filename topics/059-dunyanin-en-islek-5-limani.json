@@ -1,0 +1,91 @@
+{
+ "id": "dunyanin-en-islek-5-limani",
+ "baslik": [
+  "DÜNYANIN",
+  "EN İŞLEK",
+  "LİMANI"
+ ],
+ "kanca": [
+  "En işlek 5 limandan 4'ü",
+  "TEK bir ülkede!"
+ ],
+ "kanca_seslendirme": "Dünyanın en işlek beş konteyner limanı! İlk beşin dördü tek bir ülkede.",
+ "birim": "milyon TEU",
+ "gorsel": "cubuk",
+ "maddeler": [
+  {
+   "sira": 5,
+   "ad": "Qingdao",
+   "deger": 32.9,
+   "yer": "Çin",
+   "bilgi": [
+    "Rekor kıran",
+    "otomatik terminal"
+   ],
+   "seslendirme": "Beşinci sırada, Çingdao, Çin. Rekor kıran otomatik terminaliyle ünlü.",
+   "foto": null
+  },
+  {
+   "sira": 4,
+   "ad": "Shenzhen",
+   "deger": 35.0,
+   "yer": "Çin",
+   "bilgi": [
+    "40 yıl önce",
+    "bir balıkçı kasabasıydı"
+   ],
+   "seslendirme": "Dördüncü, Şenzen, Çin. Kırk yıl önce bir balıkçı kasabasıydı.",
+   "foto": null
+  },
+  {
+   "sira": 3,
+   "ad": "Ningbo-Zhoushan",
+   "deger": 43.9,
+   "yer": "Çin",
+   "bilgi": [
+    "Yük tonajında",
+    "dünyada 1 numara"
+   ],
+   "seslendirme": "Üçüncü, Ningbo Couşan, Çin. Toplam yük tonajında dünyada birinci.",
+   "foto": null
+  },
+  {
+   "sira": 2,
+   "ad": "Singapur",
+   "deger": 44.7,
+   "yer": "Singapur",
+   "bilgi": [
+    "Dünyanın aktarma",
+    "merkezi"
+   ],
+   "seslendirme": "İkinci, Singapur. Dünyanın aktarma merkezi.",
+   "foto": null
+  },
+  {
+   "sira": 1,
+   "ad": "Şanghay",
+   "deger": 55.1,
+   "yer": "Çin",
+   "bilgi": [
+    "16 yıldır",
+    "üst üste 1 numara"
+   ],
+   "seslendirme": "Ve bir numara, Şanghay! On altı yıldır üst üste dünyanın en işlek limanı.",
+   "foto": null
+  }
+ ],
+ "kapanis_ust": "Sen bunu",
+ "kapanis_vurgu": "biliyor muydun?",
+ "kapanis_seslendirme": "Sen bunu biliyor muydun? Yorumlara yaz, ve takip etmeyi unutma!",
+ "aciklama": "Dünyanın en işlek 5 limanı 🚢 İlk beşin dördü tek bir ülkede! Sence 1 numara hangisi? 👇",
+ "etiketler": [
+  "#liman",
+  "#ticaret",
+  "#gemi",
+  "#dünya",
+  "#bilgi",
+  "#reels",
+  "#keşfet"
+ ],
+ "notlar": "2025 konteyner hacmi (TEU; liman idareleri / Lloyd's List 2026). Shenzhen 35 milyonun biraz üzerinde."
+}

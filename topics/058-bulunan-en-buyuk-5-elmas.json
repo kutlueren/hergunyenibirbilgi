@@ -1,0 +1,91 @@
+{
+ "id": "bulunan-en-buyuk-5-elmas",
+ "baslik": [
+  "BULUNAN",
+  "EN BÜYÜK",
+  "HAM ELMAS"
+ ],
+ "kanca": [
+  "1 numara bir kraliyet",
+  "TACINI süslüyor!"
+ ],
+ "kanca_seslendirme": "Bulunan en büyük beş ham elmas! Bir numaranın parçaları bir kraliyet tacını süslüyor.",
+ "birim": "karat",
+ "gorsel": "daire",
+ "maddeler": [
+  {
+   "sira": 5,
+   "ad": "Lesedi La Rona",
+   "deger": 1111,
+   "yer": "Botsvana, 2015",
+   "bilgi": [
+    "Adı 'Işığımız'",
+    "anlamına geliyor"
+   ],
+   "seslendirme": "Beşinci sırada, Lesedi La Rona, Botsvana. Adı ışığımız anlamına geliyor.",
+   "foto": null
+  },
+  {
+   "sira": 4,
+   "ad": "Karowe elması (2025)",
+   "deger": 1476,
+   "yer": "Botsvana, 2025",
+   "bilgi": [
+    "Aynı madenden",
+    "bir dev daha"
+   ],
+   "seslendirme": "Dördüncü, İki bin yirmi beşte Karove madeninden çıkan bir dev daha.",
+   "foto": null
+  },
+  {
+   "sira": 3,
+   "ad": "Sewelô",
+   "deger": 1758,
+   "yer": "Botsvana, 2019",
+   "bilgi": [
+    "Bir moda evi",
+    "satın aldı"
+   ],
+   "seslendirme": "Üçüncü, Sevelo, Botsvana. Bir moda evi satın aldı.",
+   "foto": null
+  },
+  {
+   "sira": 2,
+   "ad": "Motswedi",
+   "deger": 2492,
+   "yer": "Botsvana, 2024",
+   "bilgi": [
+    "120 yılın",
+    "en büyük keşfi"
+   ],
+   "seslendirme": "İkinci, Motsvedi, Botsvana. Yüz yirmi yılın en büyük elması.",
+   "foto": null
+  },
+  {
+   "sira": 1,
+   "ad": "Cullinan",
+   "deger": 3106,
+   "yer": "Güney Afrika, 1905",
+   "bilgi": [
+    "Parçaları İngiliz",
+    "kraliyet mücevherlerinde"
+   ],
+   "seslendirme": "Ve bir numara, Kullinan, Güney Afrika! Parçaları İngiliz kraliyet mücevherlerini süslüyor.",
+   "foto": null
+  }
+ ],
+ "kapanis_ust": "Sen bunu",
+ "kapanis_vurgu": "biliyor muydun?",
+ "kapanis_seslendirme": "Sen bunu biliyor muydun? Yorumlara yaz, ve takip etmeyi unutma!",
+ "aciklama": "Bulunan en büyük 5 ham elmas 💎 1 numara bir kraliyet tacını süslüyor! Sence hangisi? 👇",
+ "etiketler": [
+  "#elmas",
+  "#mücevher",
+  "#dünya",
+  "#ilginç",
+  "#bilgi",
+  "#reels",
+  "#keşfet"
+ ],
+ "notlar": "Ham (kesilmemiş) ağırlık. Mücevher kalitesi olmayan karbonadolar (Sergio) hariç. 2025 Karowe elması Wikipedia listesinden."
+}

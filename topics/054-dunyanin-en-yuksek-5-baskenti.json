@@ -1,0 +1,91 @@
+{
+ "id": "dunyanin-en-yuksek-5-baskenti",
+ "baslik": [
+  "DÜNYANIN",
+  "EN YÜKSEK",
+  "BAŞKENTİ"
+ ],
+ "kanca": [
+  "1 numarada su",
+  "88 derecede KAYNIYOR!"
+ ],
+ "kanca_seslendirme": "Dünyanın en yüksekteki beş başkenti! Bir numarada su seksen sekiz derecede kaynıyor.",
+ "birim": "m",
+ "gorsel": "dag",
+ "maddeler": [
+  {
+   "sira": 5,
+   "ad": "Addis Ababa",
+   "deger": 2355,
+   "yer": "Etiyopya",
+   "bilgi": [
+    "Afrika Birliği'nin",
+    "merkezi"
+   ],
+   "seslendirme": "Beşinci sırada, Addis Ababa, Etiyopya. Afrika Birliğinin merkezi.",
+   "foto": null
+  },
+  {
+   "sira": 4,
+   "ad": "Bogota",
+   "deger": 2640,
+   "yer": "Kolombiya",
+   "bilgi": [
+    "8 milyon kişi",
+    "dağların arasında"
+   ],
+   "seslendirme": "Dördüncü, Bogota, Kolombiya. Sekiz milyon kişi dağların arasında yaşıyor.",
+   "foto": null
+  },
+  {
+   "sira": 3,
+   "ad": "Sucre",
+   "deger": 2810,
+   "yer": "Bolivya",
+   "bilgi": [
+    "Bolivya'nın anayasal",
+    "başkenti"
+   ],
+   "seslendirme": "Üçüncü, Sukre. Bolivya'nın anayasal başkenti.",
+   "foto": null
+  },
+  {
+   "sira": 2,
+   "ad": "Quito",
+   "deger": 2850,
+   "yer": "Ekvador",
+   "bilgi": [
+    "Ekvator çizgisine",
+    "sadece 25 km"
+   ],
+   "seslendirme": "İkinci, Kito, Ekvador. Ekvator çizgisine sadece yirmi beş kilometre uzakta.",
+   "foto": null
+  },
+  {
+   "sira": 1,
+   "ad": "La Paz",
+   "deger": 3640,
+   "yer": "Bolivya",
+   "bilgi": [
+    "Hükümetin merkezi;",
+    "teleferik toplu taşımada"
+   ],
+   "seslendirme": "Ve bir numara, La Paz, Bolivya! Hükümetin merkezi. Şehirde toplu taşıma teleferikle yapılıyor.",
+   "foto": null
+  }
+ ],
+ "kapanis_ust": "Sen bunu",
+ "kapanis_vurgu": "biliyor muydun?",
+ "kapanis_seslendirme": "Sen bunu biliyor muydun? Yorumlara yaz, ve takip etmeyi unutma!",
+ "aciklama": "Dünyanın en yüksek 5 başkenti 🏔️ 1 numarada su 88 derecede kaynıyor! Sence hangisi? 👇",
+ "etiketler": [
+  "#şehir",
+  "#dünya",
+  "#coğrafya",
+  "#dağ",
+  "#bilgi",
+  "#reels",
+  "#keşfet"
+ ],
+ "notlar": "Şehir merkezi rakımı, yaklaşık. Bolivya'nın iki başkenti var: Sucre (anayasal), La Paz (hükümet)."
+}

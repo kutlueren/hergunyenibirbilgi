@@ -1,0 +1,91 @@
+{
+ "id": "insan-vucudunun-en-uzun-5-kemigi",
+ "baslik": [
+  "İNSAN VÜCUDUNUN",
+  "EN UZUN",
+  "KEMİĞİ"
+ ],
+ "kanca": [
+  "1 numara, boyunun",
+  "dörtte biri kadar!"
+ ],
+ "kanca_seslendirme": "İnsan vücudunun en uzun beş kemiği! Bir numara boyunun dörtte biri kadar.",
+ "birim": "cm",
+ "gorsel": "cubuk",
+ "maddeler": [
+  {
+   "sira": 5,
+   "ad": "Dirsek kemiği (ulna)",
+   "deger": 28.2,
+   "yer": "Ön kol",
+   "bilgi": [
+    "Dirseğe çarpınca",
+    "'elektrik' bu sinirden"
+   ],
+   "seslendirme": "Beşinci sırada, Dirsek kemiği. Dirseğe çarpınca hissettiğin elektrik buradaki sinirden.",
+   "foto": null
+  },
+  {
+   "sira": 4,
+   "ad": "Pazu kemiği (humerus)",
+   "deger": 36.5,
+   "yer": "Üst kol",
+   "bilgi": [
+    "Kolun",
+    "tek kemiği"
+   ],
+   "seslendirme": "Dördüncü, Pazu kemiği. Üst kolun tek kemiği.",
+   "foto": null
+  },
+  {
+   "sira": 3,
+   "ad": "Kamış kemiği (fibula)",
+   "deger": 40.5,
+   "yer": "Alt bacak",
+   "bilgi": [
+    "İnce ama",
+    "dengeyi sağlıyor"
+   ],
+   "seslendirme": "Üçüncü, Kamış kemiği. İnce, ama dengemizi sağlıyor.",
+   "foto": null
+  },
+  {
+   "sira": 2,
+   "ad": "Kaval kemiği (tibia)",
+   "deger": 43.0,
+   "yer": "Alt bacak",
+   "bilgi": [
+    "Ağırlığı taşıyan",
+    "asıl bacak kemiği"
+   ],
+   "seslendirme": "İkinci, Kaval kemiği. Vücut ağırlığını taşıyan asıl kemik.",
+   "foto": null
+  },
+  {
+   "sira": 1,
+   "ad": "Uyluk kemiği (femur)",
+   "deger": 50.5,
+   "yer": "Üst bacak",
+   "bilgi": [
+    "Vücudun en uzun ve",
+    "en güçlü kemiği"
+   ],
+   "seslendirme": "Ve bir numara, Uyluk kemiği! Vücudun en uzun ve en güçlü kemiği.",
+   "foto": null
+  }
+ ],
+ "kapanis_ust": "Sen bunu",
+ "kapanis_vurgu": "biliyor muydun?",
+ "kapanis_seslendirme": "Sen bunu biliyor muydun? Yorumlara yaz, ve takip etmeyi unutma!",
+ "aciklama": "İnsan vücudunun en uzun 5 kemiği 🦴 1 numara boyunun dörtte biri kadar! Sence hangisi? 👇",
+ "etiketler": [
+  "#insan",
+  "#vücut",
+  "#bilim",
+  "#sağlık",
+  "#bilgi",
+  "#reels",
+  "#keşfet"
+ ],
+ "notlar": "Yetişkinde ortalama uzunluklar (Wikipedia 'List of bones of the human skeleton')."
+}

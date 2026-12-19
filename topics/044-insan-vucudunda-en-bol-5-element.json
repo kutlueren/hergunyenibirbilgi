@@ -1,0 +1,91 @@
+{
+ "id": "insan-vucudunda-en-bol-5-element",
+ "baslik": [
+  "İNSAN VÜCUDUNDA",
+  "EN BOL",
+  "ELEMENT"
+ ],
+ "kanca": [
+  "Vücudunun üçte ikisi,",
+  "aslında bir GAZ elementi!"
+ ],
+ "kanca_seslendirme": "İnsan vücudunda en bol bulunan beş element! Vücudunun üçte ikisi, aslında bir gaz elementi.",
+ "birim": "%",
+ "gorsel": "daire",
+ "maddeler": [
+  {
+   "sira": 5,
+   "ad": "Kalsiyum",
+   "deger": 1.5,
+   "yer": "Kemikler ve dişler",
+   "bilgi": [
+    "Neredeyse tamamı",
+    "kemik ve dişlerde"
+   ],
+   "seslendirme": "Beşinci sırada, Kalsiyum. Neredeyse tamamı kemiklerde ve dişlerde.",
+   "foto": null
+  },
+  {
+   "sira": 4,
+   "ad": "Azot",
+   "deger": 3.2,
+   "yer": "Proteinler ve DNA",
+   "bilgi": [
+    "Her proteinin ve",
+    "DNA'nın yapı taşı"
+   ],
+   "seslendirme": "Dördüncü, Azot. Her proteinin ve DNA'nın yapı taşı.",
+   "foto": null
+  },
+  {
+   "sira": 3,
+   "ad": "Hidrojen",
+   "deger": 9.5,
+   "yer": "Su ve tüm moleküller",
+   "bilgi": [
+    "Atom sayısında ise",
+    "açık ara 1 numara"
+   ],
+   "seslendirme": "Üçüncü, Hidrojen. Atom sayısına bakarsak açık ara birinci, ama çok hafif.",
+   "foto": null
+  },
+  {
+   "sira": 2,
+   "ad": "Karbon",
+   "deger": 18.5,
+   "yer": "Tüm organik moleküller",
+   "bilgi": [
+    "Yaşamın",
+    "iskeleti"
+   ],
+   "seslendirme": "İkinci, Karbon. Yaşamın iskeleti.",
+   "foto": null
+  },
+  {
+   "sira": 1,
+   "ad": "Oksijen",
+   "deger": 65.0,
+   "yer": "Çoğu suyun içinde",
+   "bilgi": [
+    "Çoğu vücudundaki",
+    "suyun içinde"
+   ],
+   "seslendirme": "Ve bir numara, Oksijen! Vücudunun yüzde altmış beşi. Çoğu, vücudundaki suyun içinde.",
+   "foto": null
+  }
+ ],
+ "kapanis_ust": "Sen bunu",
+ "kapanis_vurgu": "biliyor muydun?",
+ "kapanis_seslendirme": "Sen bunu biliyor muydun? Yorumlara yaz, ve takip etmeyi unutma!",
+ "aciklama": "İnsan vücudunda en bol 5 element 🧬 Vücudunun üçte ikisi aslında bir gaz elementi! Sence hangisi? 👇",
+ "etiketler": [
+  "#bilim",
+  "#insan",
+  "#vücut",
+  "#kimya",
+  "#bilgi",
+  "#reels",
+  "#keşfet"
+ ],
+ "notlar": "Kütlece yüzde (yaklaşık değerler, kaynaklarda küçük farklar olabilir)."
+}

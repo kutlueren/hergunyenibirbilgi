@@ -1,0 +1,91 @@
+{
+ "id": "turkiyenin-en-uzun-5-asma-koprusu",
+ "baslik": [
+  "TÜRKİYE'NİN",
+  "EN UZUN",
+  "ASMA KÖPRÜSÜ"
+ ],
+ "kanca": [
+  "Listedeki 5 köprüden 3'ü,",
+  "son 10 YILDA açıldı!"
+ ],
+ "kanca_seslendirme": "Türkiye'nin en uzun beş asma köprüsü! Listedeki beş köprüden üçü son on yılda açıldı.",
+ "birim": "m",
+ "gorsel": "cubuk",
+ "maddeler": [
+  {
+   "sira": 5,
+   "ad": "15 Temmuz Şehitler",
+   "deger": 1074,
+   "yer": "İstanbul, 1973",
+   "bilgi": [
+    "Asya ile Avrupa'yı",
+    "bağlayan ilk köprü"
+   ],
+   "seslendirme": "Beşinci sırada, On Beş Temmuz Şehitler Köprüsü. Asya ile Avrupa'yı bağlayan ilk köprü.",
+   "foto": null
+  },
+  {
+   "sira": 4,
+   "ad": "Fatih Sultan Mehmet",
+   "deger": 1090,
+   "yer": "İstanbul, 1988",
+   "bilgi": [
+    "Boğaz'ın en dar",
+    "yerinde"
+   ],
+   "seslendirme": "Dördüncü, Fatih Sultan Mehmet Köprüsü. Boğazın en dar yerlerinden birinde.",
+   "foto": null
+  },
+  {
+   "sira": 3,
+   "ad": "Yavuz Sultan Selim",
+   "deger": 1408,
+   "yer": "İstanbul, 2016",
+   "bilgi": [
+    "Kuleleri 322 metreyle",
+    "dünyanın en yükseklerinden"
+   ],
+   "seslendirme": "Üçüncü, Yavuz Sultan Selim Köprüsü. Kuleleri dünyanın en yükseklerinden.",
+   "foto": null
+  },
+  {
+   "sira": 2,
+   "ad": "Osmangazi",
+   "deger": 1550,
+   "yer": "İzmit Körfezi, 2016",
+   "bilgi": [
+    "Körfezi 6 dakikada",
+    "geçiriyor"
+   ],
+   "seslendirme": "İkinci, Osmangazi Köprüsü. İzmit Körfezini altı dakikada geçiriyor.",
+   "foto": null
+  },
+  {
+   "sira": 1,
+   "ad": "1915 Çanakkale",
+   "deger": 2023,
+   "yer": "Çanakkale, 2022",
+   "bilgi": [
+    "Dünyanın en uzun",
+    "orta açıklıklı köprüsü"
+   ],
+   "seslendirme": "Ve bir numara, Bin dokuz yüz on beş Çanakkale Köprüsü! Dünyanın en uzun orta açıklıklı asma köprüsü.",
+   "foto": null
+  }
+ ],
+ "kapanis_ust": "Sen bunu",
+ "kapanis_vurgu": "biliyor muydun?",
+ "kapanis_seslendirme": "Sen bunu biliyor muydun? Yorumlara yaz, ve takip etmeyi unutma!",
+ "aciklama": "Türkiye'nin en uzun 5 asma köprüsü 🌉 Listedeki 5 köprüden 3'ü son 10 yılda açıldı! Sence hangisi? 👇",
+ "etiketler": [
+  "#türkiye",
+  "#köprü",
+  "#mühendislik",
+  "#istanbul",
+  "#bilgi",
+  "#reels",
+  "#keşfet"
+ ],
+ "notlar": "Orta açıklığa göre (Yavuz Sultan Selim: asma + eğik askılı hibrit)."
+}

@@ -1,0 +1,91 @@
+{
+ "id": "en-uzun-tahtta-kalan-5-osmanli-padisahi",
+ "baslik": [
+  "EN UZUN",
+  "TAHTTA KALAN",
+  "OSMANLI PADİŞAHI"
+ ],
+ "kanca": [
+  "1 numara neredeyse",
+  "YARIM ASIR tahtta kaldı!"
+ ],
+ "kanca_seslendirme": "En uzun süre tahtta kalan beş Osmanlı padişahı! Bir numara neredeyse yarım asır tahtta kaldı.",
+ "birim": "yıl",
+ "gorsel": "cubuk",
+ "maddeler": [
+  {
+   "sira": 5,
+   "ad": "II. Mahmud",
+   "deger": 30.9,
+   "yer": "1808–1839",
+   "bilgi": [
+    "Yeniçeri Ocağı'nı",
+    "kaldıran padişah"
+   ],
+   "seslendirme": "Beşinci sırada, İkinci Mahmud. Yeniçeri Ocağını kaldıran padişah.",
+   "foto": null
+  },
+  {
+   "sira": 4,
+   "ad": "II. Mehmed (Fatih)",
+   "deger": 32.3,
+   "yer": "1444–46, 1451–81",
+   "bilgi": [
+    "İstanbul'u 21 yaşında",
+    "fethetti"
+   ],
+   "seslendirme": "Dördüncü, İkinci Mehmed, yani Fatih. İstanbul'u yirmi bir yaşında fethetti.",
+   "foto": null
+  },
+  {
+   "sira": 3,
+   "ad": "II. Abdülhamid",
+   "deger": 32.7,
+   "yer": "1876–1909",
+   "bilgi": [
+    "Hicaz Demiryolu'nu",
+    "yaptırdı"
+   ],
+   "seslendirme": "Üçüncü, İkinci Abdülhamid. Hicaz Demiryolunu yaptırdı.",
+   "foto": null
+  },
+  {
+   "sira": 2,
+   "ad": "IV. Mehmed",
+   "deger": 39.3,
+   "yer": "1648–1687",
+   "bilgi": [
+    "Tahta 6 yaşında",
+    "çıktı; lakabı Avcı"
+   ],
+   "seslendirme": "İkinci, Dördüncü Mehmed. Tahta altı yaşında çıktı, lakabı Avcı.",
+   "foto": null
+  },
+  {
+   "sira": 1,
+   "ad": "Kanuni Sultan Süleyman",
+   "deger": 45.9,
+   "yer": "1520–1566",
+   "bilgi": [
+    "İmparatorluğun",
+    "en geniş dönemi"
+   ],
+   "seslendirme": "Ve bir numara, Kanuni Sultan Süleyman! Kırk altı yıla yakın hüküm sürdü, imparatorluğun en geniş dönemi.",
+   "foto": null
+  }
+ ],
+ "kapanis_ust": "Sen bunu",
+ "kapanis_vurgu": "biliyor muydun?",
+ "kapanis_seslendirme": "Sen bunu biliyor muydun? Yorumlara yaz, ve takip etmeyi unutma!",
+ "aciklama": "En uzun tahtta kalan 5 Osmanlı padişahı 👑 1 numara neredeyse yarım asır tahtta kaldı! Sence hangisi? 👇",
+ "etiketler": [
+  "#tarih",
+  "#osmanlı",
+  "#padişah",
+  "#türkiye",
+  "#bilgi",
+  "#reels",
+  "#keşfet"
+ ],
+ "notlar": "Fatih için iki saltanat döneminin toplamı. Süreler ay hassasiyetinde yaklaşık."
+}

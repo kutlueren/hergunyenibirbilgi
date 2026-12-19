@@ -1,0 +1,79 @@
+{
+ "id": "dunyanin-4-katmani",
+ "baslik": [
+  "DÜNYA'NIN",
+  "EN KALIN",
+  "KATMANI"
+ ],
+ "kanca": [
+  "Üstünde yaşadığımız kabuk,",
+  "Dünya'nın %1'i bile değil!"
+ ],
+ "kanca_seslendirme": "Dünya'nın dört katmanı, inceden kalına! Üstünde yaşadığımız kabuk, Dünya'nın yarıçapının yüzde biri bile değil.",
+ "birim": "km",
+ "gorsel": "cubuk",
+ "maddeler": [
+  {
+   "sira": 4,
+   "ad": "Yer kabuğu",
+   "deger": 35,
+   "yer": "5–70 km",
+   "bilgi": [
+    "Okyanus altında",
+    "sadece 5-10 km"
+   ],
+   "seslendirme": "Dördüncü sırada, Yer kabuğu. Okyanusların altında sadece beş on kilometre kalınlığında.",
+   "foto": null
+  },
+  {
+   "sira": 3,
+   "ad": "İç çekirdek",
+   "deger": 1220,
+   "yer": "Merkez (yarıçap)",
+   "bilgi": [
+    "Güneş'in yüzeyi kadar",
+    "sıcak ama katı"
+   ],
+   "seslendirme": "Üçüncü, İç çekirdek. Güneşin yüzeyi kadar sıcak, ama basınçtan dolayı katı.",
+   "foto": null
+  },
+  {
+   "sira": 2,
+   "ad": "Dış çekirdek",
+   "deger": 2260,
+   "yer": "Sıvı metal",
+   "bilgi": [
+    "Akan demiri Dünya'nın",
+    "manyetik alanını üretir"
+   ],
+   "seslendirme": "İkinci, Dış çekirdek. İçinde akan sıvı demir, Dünyanın manyetik alanını üretiyor.",
+   "foto": null
+  },
+  {
+   "sira": 1,
+   "ad": "Manto",
+   "deger": 2890,
+   "yer": "Kabuk ile çekirdek arası",
+   "bilgi": [
+    "Dünya hacminin",
+    "yüzde 84'ü"
+   ],
+   "seslendirme": "Ve bir numara, Manto! Dünyanın hacminin yüzde seksen dördü.",
+   "foto": null
+  }
+ ],
+ "kapanis_ust": "Sen bunu",
+ "kapanis_vurgu": "biliyor muydun?",
+ "kapanis_seslendirme": "Sen bunu biliyor muydun? Yorumlara yaz, ve takip etmeyi unutma!",
+ "aciklama": "Dünya'nın 4 katmanı 🌍 Üstünde yaşadığımız kabuk Dünya'nın %1'i bile değil! Sence en kalın hangisi? 👇",
+ "etiketler": [
+  "#bilim",
+  "#dünya",
+  "#jeoloji",
+  "#ilginç",
+  "#bilgi",
+  "#reels",
+  "#keşfet"
+ ],
+ "notlar": "Ortalama kalınlıklar; iç çekirdek için yarıçap (USGS / NASA)."
+}

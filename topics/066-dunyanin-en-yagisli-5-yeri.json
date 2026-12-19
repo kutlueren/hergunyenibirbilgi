@@ -1,0 +1,91 @@
+{
+ "id": "dunyanin-en-yagisli-5-yeri",
+ "baslik": [
+  "DÜNYANIN",
+  "EN ÇOK YAĞMUR",
+  "ALAN YERİ"
+ ],
+ "kanca": [
+  "1 numaraya bir yılda,",
+  "Ankara'nın 30 KATI yağmur yağıyor!"
+ ],
+ "kanca_seslendirme": "Dünyanın en çok yağmur alan beş yeri! Bir numaraya bir yılda, Ankara'nın otuz katı yağmur yağıyor.",
+ "birim": "mm/yıl",
+ "gorsel": "cubuk",
+ "maddeler": [
+  {
+   "sira": 5,
+   "ad": "San Antonio de Ureca",
+   "deger": 10450,
+   "yer": "Ekvator Ginesi",
+   "bilgi": [
+    "Afrika'nın en",
+    "yağışlı yeri"
+   ],
+   "seslendirme": "Beşinci sırada, San Antonio de Ureka, Ekvator Ginesi. Afrika'nın en yağışlı yeri.",
+   "foto": null
+  },
+  {
+   "sira": 4,
+   "ad": "Cropp Nehri",
+   "deger": 11516,
+   "yer": "Yeni Zelanda",
+   "bilgi": [
+    "Bir günde 1 metreye",
+    "yakın yağış görüldü"
+   ],
+   "seslendirme": "Dördüncü, Krop Nehri, Yeni Zelanda. Bir günde bir metreye yakın yağış görüldü.",
+   "foto": null
+  },
+  {
+   "sira": 3,
+   "ad": "Tutunendo",
+   "deger": 11770,
+   "yer": "Kolombiya",
+   "bilgi": [
+    "Amerika kıtasının",
+    "en yağışlı yeri"
+   ],
+   "seslendirme": "Üçüncü, Tutunendo, Kolombiya. Amerika kıtasının en yağışlı yeri.",
+   "foto": null
+  },
+  {
+   "sira": 2,
+   "ad": "Cherrapunji",
+   "deger": 11777,
+   "yer": "Hindistan",
+   "bilgi": [
+    "Bir yılda en çok yağış",
+    "rekoru: 26 metre"
+   ],
+   "seslendirme": "İkinci, Çerapunci, Hindistan. Bir yılda en çok yağış rekoru burada.",
+   "foto": null
+  },
+  {
+   "sira": 1,
+   "ad": "Mawsynram",
+   "deger": 11872,
+   "yer": "Hindistan",
+   "bilgi": [
+    "Halk sesi kesmek için",
+    "çatılara çim seriyor"
+   ],
+   "seslendirme": "Ve bir numara, Mosinram, Hindistan! Dünyanın en yağışlı yeri. Halk yağmurun sesini kesmek için çatılara çim seriyor.",
+   "foto": null
+  }
+ ],
+ "kapanis_ust": "Sen bunu",
+ "kapanis_vurgu": "biliyor muydun?",
+ "kapanis_seslendirme": "Sen bunu biliyor muydun? Yorumlara yaz, ve takip etmeyi unutma!",
+ "aciklama": "Dünyanın en çok yağmur alan 5 yeri 🌧️ 1 numaraya Ankara'nın 30 katı yağmur yağıyor! Sence hangisi? 👇",
+ "etiketler": [
+  "#doğa",
+  "#hava",
+  "#yağmur",
+  "#dünya",
+  "#bilgi",
+  "#reels",
+  "#keşfet"
+ ],
+ "notlar": "Uzun yıllar ortalama yıllık yağış (Wikipedia 'Wettest places on Earth'). Ankara ortalaması ~400 mm."
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kitalarin-nufusu",
+ "baslik": [
+  "EN KALABALIK",
+  "KITALAR",
+  "SIRALAMASI"
+ ],
+ "kanca": [
+  "Dünyadaki her 10 kişiden",
+  "6'sı 1 numarada yaşıyor!"
+ ],
+ "kanca_seslendirme": "En kalabalıktan en az kalabalığa kıtalar! Dünyadaki her on kişiden altısı bir numarada yaşıyor.",
+ "birim": "milyon",
+ "gorsel": "ikon",
+ "maddeler": [
+  {
+   "sira": 6,
+   "ad": "Okyanusya",
+   "deger": 47,
+   "yer": "Avustralya ve adalar",
+   "bilgi": [
+    "Türkiye'nin yarısından",
+    "az nüfus"
+   ],
+   "seslendirme": "Altıncı sırada, Okyanusya. Toplam nüfusu Türkiye'nin yarısından az.",
+   "foto": null
+  },
+  {
+   "sira": 5,
+   "ad": "Güney Amerika",
+   "deger": 438,
+   "yer": "12 ülke",
+   "bilgi": [
+    "Nüfusun neredeyse yarısı",
+    "Brezilya'da"
+   ],
+   "seslendirme": "Beşinci, Güney Amerika. Nüfusunun neredeyse yarısı Brezilya'da.",
+   "foto": null
+  },
+  {
+   "sira": 4,
+   "ad": "Kuzey Amerika",
+   "deger": 617,
+   "yer": "Orta Amerika dahil",
+   "bilgi": [
+    "Karayipler ve",
+    "Orta Amerika dahil"
+   ],
+   "seslendirme": "Dördüncü, Kuzey Amerika. Orta Amerika ve Karayipler dahil.",
+   "foto": null
+  },
+  {
+   "sira": 3,
+   "ad": "Avrupa",
+   "deger": 744,
+   "yer": "Doğu ve Batı",
+   "bilgi": [
+    "Nüfusu azalan",
+    "tek kıta"
+   ],
+   "seslendirme": "Üçüncü, Avrupa. Nüfusu azalan tek kıta.",
+   "foto": null
+  },
+  {
+   "sira": 2,
+   "ad": "Afrika",
+   "deger": 1550,
+   "yer": "54 ülke",
+   "bilgi": [
+    "En hızlı büyüyen kıta;",
+    "nüfus her yıl %2,3 artıyor"
+   ],
+   "seslendirme": "İkinci, Afrika. En hızlı büyüyen kıta.",
+   "foto": null
+  },
+  {
+   "sira": 1,
+   "ad": "Asya",
+   "deger": 4840,
+   "yer": "48 ülke",
+   "bilgi": [
+    "Dünya nüfusunun",
+    "yüzde 59'u burada"
+   ],
+   "seslendirme": "Ve bir numara, Asya! Dünya nüfusunun yüzde elli dokuzu burada yaşıyor.",
+   "foto": null
+  }
+ ],
+ "kapanis_ust": "Sen bunu",
+ "kapanis_vurgu": "biliyor muydun?",
+ "kapanis_seslendirme": "Sen bunu biliyor muydun? Yorumlara yaz, ve takip etmeyi unutma!",
+ "aciklama": "Kıtalar nüfusa göre 🌍 Dünyadaki her 10 kişiden 6'sı 1 numarada yaşıyor! Sence hangisi? 👇",
+ "etiketler": [
+  "#nüfus",
+  "#kıta",
+  "#dünya",
+  "#coğrafya",
+  "#bilgi",
+  "#reels",
+  "#keşfet"
+ ],
+ "notlar": "BM World Population Prospects 2024, 2025 tahmini (statisticstimes). Antarktika'da kalıcı nüfus yok.",
+ "ikon": "insan",
+ "ikon_deger": 250,
+ "ikon_etiket": "250 milyon kişi"
+}

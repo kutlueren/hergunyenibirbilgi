@@ -4,7 +4,7 @@ import re
 
 STOP = {"gölü", "golu", "çölü", "okyanusu", "dağı", "adası", "ili", "ülkesi", "binası", "havalimanı", "dili",
         "the", "de", "ve", "okyanusya", "mandarin", "gezegen", "kulesi", "merkezi",
-        "baraj", "barajı", "stadyumu", "tüneli", "köprüsü", "heykeli", "mont"}
+        "baraj", "barajı", "stadyumu", "tüneli", "köprüsü", "heykeli", "mont", "general", "kemiği"}
 
 
 def _low(s):

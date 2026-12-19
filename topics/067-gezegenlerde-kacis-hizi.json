@@ -1,0 +1,91 @@
+{
+ "id": "gezegenlerde-kacis-hizi",
+ "baslik": [
+  "KAÇMASI EN ZOR",
+  "OLAN",
+  "GEZEGEN"
+ ],
+ "kanca": [
+  "1 numaradan kaçmak için",
+  "saniyede 60 KM hız lazım!"
+ ],
+ "kanca_seslendirme": "Kütle çekiminden kaçması en zor beş gezegen! Bir numaradan kaçmak için saniyede altmış kilometre hız lazım.",
+ "birim": "km/s",
+ "gorsel": "cubuk",
+ "maddeler": [
+  {
+   "sira": 5,
+   "ad": "Dünya",
+   "deger": 11.2,
+   "yer": "Bizim gezegen",
+   "bilgi": [
+    "Roketler bu hıza",
+    "ulaşmak zorunda"
+   ],
+   "seslendirme": "Beşinci sırada, Dünya. Roketler uzaya kaçmak için bu hıza ulaşmak zorunda.",
+   "foto": "Earth"
+  },
+  {
+   "sira": 4,
+   "ad": "Uranüs",
+   "deger": 21.3,
+   "yer": "Buz devi",
+   "bilgi": [
+    "Dünya'nın",
+    "neredeyse iki katı"
+   ],
+   "seslendirme": "Dördüncü, Uranüs. Dünyanın neredeyse iki katı.",
+   "foto": "Uranus"
+  },
+  {
+   "sira": 3,
+   "ad": "Neptün",
+   "deger": 23.5,
+   "yer": "Buz devi",
+   "bilgi": [
+    "En güçlü rüzgarlar",
+    "da burada"
+   ],
+   "seslendirme": "Üçüncü, Neptün. Güneş Sisteminin en güçlü rüzgarları da burada.",
+   "foto": "Neptune"
+  },
+  {
+   "sira": 2,
+   "ad": "Satürn",
+   "deger": 35.5,
+   "yer": "Gaz devi",
+   "bilgi": [
+    "Suda yüzebilecek",
+    "kadar hafif"
+   ],
+   "seslendirme": "İkinci, Satürn. Ortalama yoğunluğu sudan bile düşük.",
+   "foto": "Saturn"
+  },
+  {
+   "sira": 1,
+   "ad": "Jüpiter",
+   "deger": 59.5,
+   "yer": "Gaz devi",
+   "bilgi": [
+    "Diğer tüm gezegenlerin",
+    "toplamından ağır"
+   ],
+   "seslendirme": "Ve bir numara, Jüpiter! Diğer tüm gezegenlerin toplamından daha ağır.",
+   "foto": "Jupiter"
+  }
+ ],
+ "kapanis_ust": "Sen bunu",
+ "kapanis_vurgu": "biliyor muydun?",
+ "kapanis_seslendirme": "Sen bunu biliyor muydun? Yorumlara yaz, ve takip etmeyi unutma!",
+ "aciklama": "Kaçması en zor 5 gezegen 🚀 1 numaradan kaçmak için saniyede 60 km hız lazım! Sence hangisi? 👇",
+ "etiketler": [
+  "#uzay",
+  "#gezegen",
+  "#roket",
+  "#bilim",
+  "#bilgi",
+  "#reels",
+  "#keşfet"
+ ],
+ "notlar": "Kurtulma (kaçış) hızı, NASA Gezegen Bilgi Tablosu."
+}

@@ -1,0 +1,91 @@
+{
+ "id": "dunyanin-en-buyuk-5-agaci",
+ "baslik": [
+  "DÜNYANIN",
+  "HACİMCE EN BÜYÜK",
+  "AĞACI"
+ ],
+ "kanca": [
+  "1 numara 2.000 yıldan",
+  "daha YAŞLI!"
+ ],
+ "kanca_seslendirme": "Hacimce dünyanın en büyük beş ağacı! Bir numara iki bin yıldan daha yaşlı.",
+ "birim": "m³",
+ "gorsel": "cubuk",
+ "maddeler": [
+  {
+   "sira": 5,
+   "ad": "Stagg",
+   "deger": 1205,
+   "yer": "Kaliforniya, ABD",
+   "bilgi": [
+    "Özel bir arazide",
+    "büyüyen dev"
+   ],
+   "seslendirme": "Beşinci sırada, Stag. Özel bir arazide büyüyen dev bir sekoya.",
+   "foto": null
+  },
+  {
+   "sira": 4,
+   "ad": "Lincoln",
+   "deger": 1259,
+   "yer": "Sekoya Milli Parkı",
+   "bilgi": [
+    "Adını bir ABD",
+    "başkanından alıyor"
+   ],
+   "seslendirme": "Dördüncü, Linkın. Adını bir Amerikan başkanından alıyor.",
+   "foto": null
+  },
+  {
+   "sira": 3,
+   "ad": "President",
+   "deger": 1278,
+   "yer": "Sekoya Milli Parkı",
+   "bilgi": [
+    "Yaklaşık 3.200 yaşında",
+    ""
+   ],
+   "seslendirme": "Üçüncü, Prezident. Yaklaşık üç bin iki yüz yaşında.",
+   "foto": null
+  },
+  {
+   "sira": 2,
+   "ad": "General Grant",
+   "deger": 1320,
+   "yer": "Kings Canyon, ABD",
+   "bilgi": [
+    "ABD'nin resmi",
+    "'Noel ağacı'"
+   ],
+   "seslendirme": "İkinci, Grant Ağacı. Amerika'nın resmi Noel ağacı.",
+   "foto": null
+  },
+  {
+   "sira": 1,
+   "ad": "General Sherman",
+   "deger": 1487,
+   "yer": "Sekoya Milli Parkı",
+   "bilgi": [
+    "Gövdesi 1.900 ton;",
+    "yaşı 2.200 civarı"
+   ],
+   "seslendirme": "Ve bir numara, General Şörmın! Hacimce dünyanın en büyük ağacı, yaklaşık iki bin iki yüz yaşında.",
+   "foto": null
+  }
+ ],
+ "kapanis_ust": "Sen bunu",
+ "kapanis_vurgu": "biliyor muydun?",
+ "kapanis_seslendirme": "Sen bunu biliyor muydun? Yorumlara yaz, ve takip etmeyi unutma!",
+ "aciklama": "Hacimce dünyanın en büyük 5 ağacı 🌳 1 numara 2.000 yıldan daha yaşlı! Sence hangisi? 👇",
+ "etiketler": [
+  "#doğa",
+  "#ağaç",
+  "#sekoya",
+  "#dünya",
+  "#bilgi",
+  "#reels",
+  "#keşfet"
+ ],
+ "notlar": "Dev sekoyalar, gövde hacmi (Wikipedia 'List of largest giant sequoias'). Ölçümler yıllara göre biraz değişir."
+}

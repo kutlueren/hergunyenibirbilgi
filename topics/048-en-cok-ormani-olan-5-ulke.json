@@ -1,0 +1,92 @@
+{
+ "id": "en-cok-ormani-olan-5-ulke",
+ "baslik": [
+  "EN ÇOK",
+  "ORMANI OLAN",
+  "ÜLKE"
+ ],
+ "kanca": [
+  "Dünyadaki ormanların",
+  "beşte biri TEK ülkede!"
+ ],
+ "kanca_seslendirme": "En çok ormanı olan beş ülke! Dünyadaki ormanların beşte biri tek bir ülkede.",
+ "birim": "milyon hektar",
+ "gorsel": "sekil",
+ "maddeler": [
+  {
+   "sira": 5,
+   "ad": "Çin",
+   "deger": 227.1,
+   "yer": "Asya",
+   "bilgi": [
+    "Son 35 yılda 70 milyon",
+    "hektar orman ekledi"
+   ],
+   "seslendirme": "Beşinci sırada, Çin. Son otuz beş yılda yetmiş milyon hektar orman ekledi.",
+   "foto": null
+  },
+  {
+   "sira": 4,
+   "ad": "ABD",
+   "deger": 308.9,
+   "yer": "Kuzey Amerika",
+   "bilgi": [
+    "Dünyanın en yüksek",
+    "ağaçları burada"
+   ],
+   "seslendirme": "Dördüncü, Amerika Birleşik Devletleri. Dünyanın en yüksek ağaçları burada.",
+   "foto": null
+  },
+  {
+   "sira": 3,
+   "ad": "Kanada",
+   "deger": 368.8,
+   "yer": "Kuzey Amerika",
+   "bilgi": [
+    "Kuzey ormanları",
+    "milyonlarca göl barındırıyor"
+   ],
+   "seslendirme": "Üçüncü, Kanada. Kuzey ormanları milyonlarca gölü barındırıyor.",
+   "foto": null
+  },
+  {
+   "sira": 2,
+   "ad": "Brezilya",
+   "deger": 486.1,
+   "yer": "Güney Amerika",
+   "bilgi": [
+    "Amazon'un",
+    "büyük kısmı burada"
+   ],
+   "seslendirme": "İkinci, Brezilya. Amazon ormanlarının büyük kısmı burada.",
+   "foto": null
+  },
+  {
+   "sira": 1,
+   "ad": "Rusya",
+   "deger": 832.6,
+   "yer": "Avrupa – Asya",
+   "bilgi": [
+    "Dünya ormanlarının",
+    "beşte biri: tayga"
+   ],
+   "seslendirme": "Ve bir numara, Rusya! Dünyadaki ormanların beşte biri, sonsuz tayga ormanları.",
+   "foto": null
+  }
+ ],
+ "kapanis_ust": "Sen bunu",
+ "kapanis_vurgu": "biliyor muydun?",
+ "kapanis_seslendirme": "Sen bunu biliyor muydun? Yorumlara yaz, ve takip etmeyi unutma!",
+ "aciklama": "En çok ormanı olan 5 ülke 🌲 Dünyadaki ormanların beşte biri tek ülkede! Sence hangisi? 👇",
+ "etiketler": [
+  "#orman",
+  "#doğa",
+  "#dünya",
+  "#çevre",
+  "#bilgi",
+  "#reels",
+  "#keşfet"
+ ],
+ "notlar": "FAO Küresel Orman Kaynakları Değerlendirmesi 2025 (FRA 2025).",
+ "stil": "kara"
+}

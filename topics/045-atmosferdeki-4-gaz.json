@@ -1,0 +1,79 @@
+{
+ "id": "atmosferdeki-4-gaz",
+ "baslik": [
+  "SOLUDUĞUMUZ",
+  "HAVADAKİ EN BOL",
+  "GAZ"
+ ],
+ "kanca": [
+  "Soluduğun havanın sadece",
+  "beşte biri OKSİJEN!"
+ ],
+ "kanca_seslendirme": "Soluduğumuz havadaki en bol dört gaz! Havanın sadece beşte biri oksijen.",
+ "birim": "%",
+ "gorsel": "daire",
+ "maddeler": [
+  {
+   "sira": 4,
+   "ad": "Karbondioksit",
+   "deger": 0.04,
+   "yer": "Atmosfer",
+   "bilgi": [
+    "Az ama iklimi",
+    "en çok etkileyenlerden"
+   ],
+   "seslendirme": "Dördüncü sırada, Karbondioksit. Çok az, ama iklimi en çok etkileyen gazlardan.",
+   "foto": null
+  },
+  {
+   "sira": 3,
+   "ad": "Argon",
+   "deger": 0.93,
+   "yer": "Atmosfer",
+   "bilgi": [
+    "Ampullerin içini",
+    "dolduran soy gaz"
+   ],
+   "seslendirme": "Üçüncü, Argon. Ampullerin içini dolduran bir soy gaz.",
+   "foto": null
+  },
+  {
+   "sira": 2,
+   "ad": "Oksijen",
+   "deger": 20.95,
+   "yer": "Atmosfer",
+   "bilgi": [
+    "Çoğunu bitkiler ve",
+    "okyanuslardaki algler üretir"
+   ],
+   "seslendirme": "İkinci, Oksijen. Çoğunu bitkiler ve okyanuslardaki minik algler üretiyor.",
+   "foto": null
+  },
+  {
+   "sira": 1,
+   "ad": "Azot",
+   "deger": 78.08,
+   "yer": "Atmosfer",
+   "bilgi": [
+    "Her nefeste ciğerine",
+    "girip aynen çıkıyor"
+   ],
+   "seslendirme": "Ve bir numara, Azot! Havanın neredeyse beşte dördü. Her nefeste ciğerine girip aynen geri çıkıyor.",
+   "foto": null
+  }
+ ],
+ "kapanis_ust": "Sen bunu",
+ "kapanis_vurgu": "biliyor muydun?",
+ "kapanis_seslendirme": "Sen bunu biliyor muydun? Yorumlara yaz, ve takip etmeyi unutma!",
+ "aciklama": "Soluduğumuz havadaki en bol 4 gaz 🌬️ Havanın sadece beşte biri oksijen! Sence 1 numara hangisi? 👇",
+ "etiketler": [
+  "#bilim",
+  "#hava",
+  "#atmosfer",
+  "#doğa",
+  "#bilgi",
+  "#reels",
+  "#keşfet"
+ ],
+ "notlar": "Kuru hava, hacimce yüzde (NASA / NOAA)."
+}

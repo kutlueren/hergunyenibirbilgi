@@ -1,0 +1,91 @@
+{
+ "id": "karadenize-dokulen-en-uzun-5-nehir",
+ "baslik": [
+  "KARADENİZ'E DÖKÜLEN",
+  "EN UZUN",
+  "NEHİR"
+ ],
+ "kanca": [
+  "Listede iki",
+  "TÜRK nehri var!"
+ ],
+ "kanca_seslendirme": "Karadeniz'e dökülen en uzun beş nehir! Listede iki Türk nehri var.",
+ "birim": "km",
+ "gorsel": "cubuk",
+ "maddeler": [
+  {
+   "sira": 5,
+   "ad": "Sakarya",
+   "deger": 824,
+   "yer": "Türkiye",
+   "bilgi": [
+    "Kurtuluş Savaşı'nın",
+    "dönüm noktası"
+   ],
+   "seslendirme": "Beşinci sırada, Sakarya. Kurtuluş Savaşının dönüm noktası.",
+   "foto": null
+  },
+  {
+   "sira": 4,
+   "ad": "Kızılırmak",
+   "deger": 1355,
+   "yer": "Türkiye",
+   "bilgi": [
+    "Tamamı Türkiye'de olan",
+    "en uzun nehir"
+   ],
+   "seslendirme": "Dördüncü, Kızılırmak. Tamamı Türkiye'de olan en uzun nehir.",
+   "foto": null
+  },
+  {
+   "sira": 3,
+   "ad": "Dinyester",
+   "deger": 1362,
+   "yer": "Ukrayna – Moldova",
+   "bilgi": [
+    "Moldova'nın",
+    "can damarı"
+   ],
+   "seslendirme": "Üçüncü, Dinyester. Moldova'nın can damarı.",
+   "foto": null
+  },
+  {
+   "sira": 2,
+   "ad": "Dinyeper",
+   "deger": 2201,
+   "yer": "Rusya – Belarus – Ukrayna",
+   "bilgi": [
+    "Kiev'in ortasından",
+    "geçiyor"
+   ],
+   "seslendirme": "İkinci, Dinyeper. Kiev'in ortasından geçiyor.",
+   "foto": null
+  },
+  {
+   "sira": 1,
+   "ad": "Tuna",
+   "deger": 2850,
+   "yer": "10 ülke",
+   "bilgi": [
+    "Dünyada en çok",
+    "ülkeden geçen nehir"
+   ],
+   "seslendirme": "Ve bir numara, Tuna! On ülkeden geçerek Karadeniz'e dökülüyor.",
+   "foto": null
+  }
+ ],
+ "kapanis_ust": "Sen bunu",
+ "kapanis_vurgu": "biliyor muydun?",
+ "kapanis_seslendirme": "Sen bunu biliyor muydun? Yorumlara yaz, ve takip etmeyi unutma!",
+ "aciklama": "Karadeniz'e dökülen en uzun 5 nehir 🌊 Listede iki Türk nehri var! Sence 1 numara hangisi? 👇",
+ "etiketler": [
+  "#karadeniz",
+  "#nehir",
+  "#türkiye",
+  "#coğrafya",
+  "#bilgi",
+  "#reels",
+  "#keşfet"
+ ],
+ "notlar": "Doğrudan Karadeniz'e dökülenler; Azak Denizi'ne dökülen Don hariç."
+}

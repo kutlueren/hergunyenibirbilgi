@@ -1,0 +1,92 @@
+{
+ "id": "turkiyenin-en-buyuk-5-komsusu",
+ "baslik": [
+  "TÜRKİYE'NİN",
+  "EN BÜYÜK",
+  "KOMŞUSU"
+ ],
+ "kanca": [
+  "1 numara, Türkiye'nin",
+  "2 KATINDAN büyük!"
+ ],
+ "kanca_seslendirme": "Türkiye'nin en büyük beş komşusu! Bir numara, Türkiye'nin iki katından büyük.",
+ "birim": "km²",
+ "gorsel": "sekil",
+ "maddeler": [
+  {
+   "sira": 5,
+   "ad": "Bulgaristan",
+   "deger": 110994,
+   "yer": "Avrupa",
+   "bilgi": [
+    "Gül yağı üretiminde",
+    "dünya lideri"
+   ],
+   "seslendirme": "Beşinci sırada, Bulgaristan. Gül yağı üretiminde dünya lideri.",
+   "foto": null
+  },
+  {
+   "sira": 4,
+   "ad": "Yunanistan",
+   "deger": 131957,
+   "yer": "Avrupa",
+   "bilgi": [
+    "6.000'den fazla",
+    "adası var"
+   ],
+   "seslendirme": "Dördüncü, Yunanistan. Altı binden fazla adası var.",
+   "foto": null
+  },
+  {
+   "sira": 3,
+   "ad": "Suriye",
+   "deger": 185180,
+   "yer": "Asya",
+   "bilgi": [
+    "En uzun kara",
+    "sınırımız: 911 km"
+   ],
+   "seslendirme": "Üçüncü, Suriye. En uzun kara sınırımız.",
+   "foto": null
+  },
+  {
+   "sira": 2,
+   "ad": "Irak",
+   "deger": 438317,
+   "yer": "Asya",
+   "bilgi": [
+    "Dicle ve Fırat",
+    "Türkiye'den geliyor"
+   ],
+   "seslendirme": "İkinci, Irak. Dicle ve Fırat Türkiye'den doğup buraya akıyor.",
+   "foto": null
+  },
+  {
+   "sira": 1,
+   "ad": "İran",
+   "deger": 1648195,
+   "yer": "Asya",
+   "bilgi": [
+    "Türkiye'nin",
+    "iki katından büyük"
+   ],
+   "seslendirme": "Ve bir numara, İran! Türkiye'nin iki katından büyük.",
+   "foto": null
+  }
+ ],
+ "kapanis_ust": "Sen bunu",
+ "kapanis_vurgu": "biliyor muydun?",
+ "kapanis_seslendirme": "Sen bunu biliyor muydun? Yorumlara yaz, ve takip etmeyi unutma!",
+ "aciklama": "Türkiye'nin en büyük 5 komşusu 🗺️ 1 numara Türkiye'nin 2 katından büyük! Sence hangisi? 👇",
+ "etiketler": [
+  "#türkiye",
+  "#komşu",
+  "#harita",
+  "#coğrafya",
+  "#bilgi",
+  "#reels",
+  "#keşfet"
+ ],
+ "notlar": "Toplam yüzölçümü (CIA World Factbook). Türkiye 783.562 km².",
+ "stil": "kara"
+}

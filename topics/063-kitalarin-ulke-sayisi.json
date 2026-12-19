@@ -1,0 +1,103 @@
+{
+ "id": "kitalarin-ulke-sayisi",
+ "baslik": [
+  "EN ÇOK ÜLKESİ",
+  "OLAN",
+  "KITA"
+ ],
+ "kanca": [
+  "Dünyadaki her 4 ülkeden",
+  "1'i 1 NUMARADA!"
+ ],
+ "kanca_seslendirme": "En çok ülkesi olan kıtalar! Dünyadaki her dört ülkeden biri bir numarada.",
+ "birim": "ülke",
+ "gorsel": "cubuk",
+ "maddeler": [
+  {
+   "sira": 6,
+   "ad": "Güney Amerika",
+   "deger": 12,
+   "yer": "",
+   "bilgi": [
+    "En büyüğü",
+    "Brezilya"
+   ],
+   "seslendirme": "Altıncı sırada, Güney Amerika. On iki ülke, en büyüğü Brezilya.",
+   "foto": null
+  },
+  {
+   "sira": 5,
+   "ad": "Okyanusya",
+   "deger": 14,
+   "yer": "",
+   "bilgi": [
+    "Çoğu küçük",
+    "ada ülkesi"
+   ],
+   "seslendirme": "Beşinci, Okyanusya. Çoğu küçük ada ülkesi.",
+   "foto": null
+  },
+  {
+   "sira": 4,
+   "ad": "Kuzey Amerika",
+   "deger": 23,
+   "yer": "Orta Amerika dahil",
+   "bilgi": [
+    "Karayip ada",
+    "ülkeleri dahil"
+   ],
+   "seslendirme": "Dördüncü, Kuzey Amerika. Karayip ada ülkeleri dahil.",
+   "foto": null
+  },
+  {
+   "sira": 3,
+   "ad": "Avrupa",
+   "deger": 44,
+   "yer": "",
+   "bilgi": [
+    "Dünyanın en küçük",
+    "ülkesi Vatikan burada"
+   ],
+   "seslendirme": "Üçüncü, Avrupa. Dünyanın en küçük ülkesi Vatikan burada.",
+   "foto": null
+  },
+  {
+   "sira": 2,
+   "ad": "Asya",
+   "deger": 48,
+   "yer": "",
+   "bilgi": [
+    "Dünyanın en kalabalık",
+    "iki ülkesi burada"
+   ],
+   "seslendirme": "İkinci, Asya. En kalabalık iki ülke burada.",
+   "foto": null
+  },
+  {
+   "sira": 1,
+   "ad": "Afrika",
+   "deger": 54,
+   "yer": "",
+   "bilgi": [
+    "Hepsi BM üyesi",
+    "54 bağımsız ülke"
+   ],
+   "seslendirme": "Ve bir numara, Afrika! Elli dört ülke. Dünyadaki her dört ülkeden biri.",
+   "foto": null
+  }
+ ],
+ "kapanis_ust": "Sen bunu",
+ "kapanis_vurgu": "biliyor muydun?",
+ "kapanis_seslendirme": "Sen bunu biliyor muydun? Yorumlara yaz, ve takip etmeyi unutma!",
+ "aciklama": "En çok ülkesi olan kıtalar 🌍 Dünyadaki her 4 ülkeden 1'i 1 numarada! Sence hangisi? 👇",
+ "etiketler": [
+  "#kıta",
+  "#ülke",
+  "#dünya",
+  "#coğrafya",
+  "#bilgi",
+  "#reels",
+  "#keşfet"
+ ],
+ "notlar": "BM üyesi bağımsız ülkeler; iki kıtaya yayılan ülkeler (Türkiye, Rusya vb.) tek kıtada sayıldı, kaynaklara göre Avrupa/Asya sayısı biraz değişir."
+}

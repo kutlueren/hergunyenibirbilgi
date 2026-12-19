@@ -1,0 +1,79 @@
+{
+ "id": "turkiyenin-en-yuksek-4-binasi",
+ "baslik": [
+  "TÜRKİYE'NİN",
+  "EN YÜKSEK",
+  "BİNASI"
+ ],
+ "kanca": [
+  "1 numara 2024'te bitti ve",
+  "rakibini 50 METRE geçti!"
+ ],
+ "kanca_seslendirme": "Türkiye'nin en yüksek dört binası! Bir numara iki bin yirmi dörtte bitti ve en yakın rakibini elli metre geçti.",
+ "birim": "m",
+ "gorsel": "bina",
+ "maddeler": [
+  {
+   "sira": 4,
+   "ad": "İstanbul Sapphire",
+   "deger": 261,
+   "yer": "Levent, İstanbul",
+   "bilgi": [
+    "2011'de Türkiye'nin",
+    "en yükseği oldu"
+   ],
+   "seslendirme": "Dördüncü sırada, İstanbul Sefayr, Levent. İki bin on birde Türkiye'nin en yüksek binası oldu.",
+   "foto": null
+  },
+  {
+   "sira": 3,
+   "ad": "Skyland İstanbul",
+   "deger": 284,
+   "yer": "Sarıyer, İstanbul",
+   "bilgi": [
+    "Aynı boyda",
+    "ikiz kuleler"
+   ],
+   "seslendirme": "Üçüncü, Skayland İstanbul, Sarıyer. Aynı boyda ikiz kuleler.",
+   "foto": null
+  },
+  {
+   "sira": 2,
+   "ad": "Metropol İstanbul",
+   "deger": 301,
+   "yer": "Ataşehir, İstanbul",
+   "bilgi": [
+    "Türkiye'de 300 metreyi",
+    "ilk aşan bina"
+   ],
+   "seslendirme": "İkinci, Metropol İstanbul, Ataşehir. Türkiye'de üç yüz metreyi ilk aşan bina.",
+   "foto": null
+  },
+  {
+   "sira": 1,
+   "ad": "Merkez Bankası Kulesi",
+   "deger": 352,
+   "yer": "Ataşehir, İstanbul",
+   "bilgi": [
+    "İstanbul Finans",
+    "Merkezi'nin simgesi"
+   ],
+   "seslendirme": "Ve bir numara, Merkez Bankası Kulesi! Türkiye'nin en yüksek binası, İstanbul Finans Merkezinin simgesi.",
+   "foto": null
+  }
+ ],
+ "kapanis_ust": "Sen bunu",
+ "kapanis_vurgu": "biliyor muydun?",
+ "kapanis_seslendirme": "Sen bunu biliyor muydun? Yorumlara yaz, ve takip etmeyi unutma!",
+ "aciklama": "Türkiye'nin en yüksek 4 binası 🏙️ 1 numara 2024'te bitti ve rakibini 50 metre geçti! Sence hangisi? 👇",
+ "etiketler": [
+  "#türkiye",
+  "#istanbul",
+  "#mimari",
+  "#bina",
+  "#bilgi",
+  "#reels",
+  "#keşfet"
+ ],
+ "notlar": "Wikipedia 'Türkiye'deki en yüksek binalar' listesi (Metropol tepe dahil 301 m). TCMB Kulesi CTBUH'ye göre 353,9 m."
+}

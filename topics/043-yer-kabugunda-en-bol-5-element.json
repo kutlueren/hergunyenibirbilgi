@@ -1,0 +1,91 @@
+{
+ "id": "yer-kabugunda-en-bol-5-element",
+ "baslik": [
+  "YER KABUĞUNDA",
+  "EN BOL",
+  "ELEMENT"
+ ],
+ "kanca": [
+  "Yer kabuğunun neredeyse yarısı,",
+  "soluduğumuz bir GAZDAN!"
+ ],
+ "kanca_seslendirme": "Yer kabuğunda en bol bulunan beş element! Yer kabuğunun neredeyse yarısı, soluduğumuz bir gazdan oluşuyor.",
+ "birim": "%",
+ "gorsel": "daire",
+ "maddeler": [
+  {
+   "sira": 5,
+   "ad": "Kalsiyum",
+   "deger": 4.15,
+   "yer": "Kireçtaşı, mermer",
+   "bilgi": [
+    "Kemiklerimizdeki",
+    "elementin aynısı"
+   ],
+   "seslendirme": "Beşinci sırada, Kalsiyum. Kireçtaşının ve mermerin temeli, kemiklerimizdeki elementin aynısı.",
+   "foto": null
+  },
+  {
+   "sira": 4,
+   "ad": "Demir",
+   "deger": 5.63,
+   "yer": "Yer kabuğu ve çekirdek",
+   "bilgi": [
+    "Dünya'nın çekirdeği",
+    "çoğunlukla demir"
+   ],
+   "seslendirme": "Dördüncü, Demir. Dünya'nın çekirdeği ise büyük ölçüde demirden oluşuyor.",
+   "foto": null
+  },
+  {
+   "sira": 3,
+   "ad": "Alüminyum",
+   "deger": 8.23,
+   "yer": "Boksit cevheri",
+   "bilgi": [
+    "Kabuktaki en bol metal",
+    ""
+   ],
+   "seslendirme": "Üçüncü, Alüminyum. Yer kabuğundaki en bol metal.",
+   "foto": null
+  },
+  {
+   "sira": 2,
+   "ad": "Silisyum",
+   "deger": 28.2,
+   "yer": "Kum, kuvars",
+   "bilgi": [
+    "Kum ve camın",
+    "ana maddesi"
+   ],
+   "seslendirme": "İkinci, Silisyum. Kumun, camın ve bilgisayar çiplerinin ana maddesi.",
+   "foto": null
+  },
+  {
+   "sira": 1,
+   "ad": "Oksijen",
+   "deger": 46.1,
+   "yer": "Kayaçlara bağlı",
+   "bilgi": [
+    "Gaz olarak değil,",
+    "kayaçlara bağlı halde"
+   ],
+   "seslendirme": "Ve bir numara, Oksijen! Yer kabuğunun neredeyse yarısı. Ama gaz olarak değil, kayaçların içine bağlı halde.",
+   "foto": null
+  }
+ ],
+ "kapanis_ust": "Sen bunu",
+ "kapanis_vurgu": "biliyor muydun?",
+ "kapanis_seslendirme": "Sen bunu biliyor muydun? Yorumlara yaz, ve takip etmeyi unutma!",
+ "aciklama": "Yer kabuğunda en bol 5 element 🪨 Kabuğun neredeyse yarısı soluduğumuz bir gazdan! Sence hangisi? 👇",
+ "etiketler": [
+  "#bilim",
+  "#kimya",
+  "#element",
+  "#doğa",
+  "#bilgi",
+  "#reels",
+  "#keşfet"
+ ],
+ "notlar": "Kütlece yüzde (CRC Handbook değerleri)."
+}

@@ -1,0 +1,91 @@
+{
+ "id": "dunyanin-en-buyuk-5-goktasi",
+ "baslik": [
+  "DÜNYADA BULUNAN",
+  "EN BÜYÜK",
+  "GÖKTAŞI"
+ ],
+ "kanca": [
+  "1 numara o kadar ağır ki,",
+  "düştüğü yerden HİÇ taşınamadı!"
+ ],
+ "kanca_seslendirme": "Dünyada bulunan en büyük beş göktaşı! Bir numara o kadar ağır ki, düştüğü yerden hiç taşınamadı.",
+ "birim": "ton",
+ "gorsel": "daire",
+ "maddeler": [
+  {
+   "sira": 5,
+   "ad": "Bacubirito",
+   "deger": 22,
+   "yer": "Meksika",
+   "bilgi": [
+    "1863'te bulundu;",
+    "Meksika'nın en büyüğü"
+   ],
+   "seslendirme": "Beşinci sırada, Bakubirito, Meksika. Ülkenin en büyük göktaşı.",
+   "foto": null
+  },
+  {
+   "sira": 4,
+   "ad": "Armanty",
+   "deger": 28,
+   "yer": "Sincan, Çin",
+   "bilgi": [
+    "Büyük bir göktaşının",
+    "en iri parçası"
+   ],
+   "seslendirme": "Dördüncü, Armanti, Çin. Büyük bir göktaşının en iri parçası.",
+   "foto": null
+  },
+  {
+   "sira": 3,
+   "ad": "Gancedo",
+   "deger": 30.8,
+   "yer": "Chaco, Arjantin",
+   "bilgi": [
+    "2016'da",
+    "topraktan çıkarıldı"
+   ],
+   "seslendirme": "Üçüncü, Gansedo, Arjantin. İki bin on altıda topraktan çıkarıldı.",
+   "foto": null
+  },
+  {
+   "sira": 2,
+   "ad": "Ahnighito",
+   "deger": 30.9,
+   "yer": "Grönland",
+   "bilgi": [
+    "New York'ta bir",
+    "müzede sergileniyor"
+   ],
+   "seslendirme": "İkinci, Anigito, Grönland. Şimdi New York'ta bir müzede sergileniyor.",
+   "foto": null
+  },
+  {
+   "sira": 1,
+   "ad": "Hoba",
+   "deger": 60,
+   "yer": "Namibya",
+   "bilgi": [
+    "Tek parça, yaklaşık",
+    "80.000 yıl önce düştü"
+   ],
+   "seslendirme": "Ve bir numara, Hoba, Namibya! Tek parça, altmış ton. Düştüğü yerden hiç kıpırdatılamadı.",
+   "foto": null
+  }
+ ],
+ "kapanis_ust": "Sen bunu",
+ "kapanis_vurgu": "biliyor muydun?",
+ "kapanis_seslendirme": "Sen bunu biliyor muydun? Yorumlara yaz, ve takip etmeyi unutma!",
+ "aciklama": "Dünyada bulunan en büyük 5 göktaşı ☄️ 1 numara düştüğü yerden hiç taşınamadı! Sence hangisi? 👇",
+ "etiketler": [
+  "#uzay",
+  "#göktaşı",
+  "#bilim",
+  "#ilginç",
+  "#bilgi",
+  "#reels",
+  "#keşfet"
+ ],
+ "notlar": "Wikipedia 'List of largest meteorites on Earth'. 2. ve 3. sıra kaynaklara göre değişebilir (AMNH Chaco'yu 37 t sayıyor)."
+}
