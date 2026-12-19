@@ -229,8 +229,16 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": null,
+ "pending": {
+  "key": "20261219",
+  "topic_id": "alplerin-en-yuksek-5-dagi",
+  "file_id": "BAACAgIAAxkDAAOXayZXqPJ-SYM_4JV0Lm_HkGb5B6IAAvGsAAKkPTFJ-n8hejjTWN09BA",
+  "message_id": 151,
+  "caption": "Alplerin en yüksek 5 dağı 🏔️ 1 numaranın zirvesi her yıl boyu değişiyor! Sence hangisi? 👇\n\n#alpler #dağ #avrupa #doğa #bilgi #reels #keşfet",
+  "theme": "özel",
+  "created": "2026-12-19T10:08:41+00:00"
+ },
  "tg_offset": 518928519,
- "last_daily": "20261218",
+ "last_daily": "20261219",
  "last_theme": "mercan"
 }
