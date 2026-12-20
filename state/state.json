@@ -235,8 +235,16 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": null,
+ "pending": {
+  "key": "20261220",
+  "topic_id": "akdenizin-en-buyuk-5-adasi",
+  "file_id": "BAACAgIAAxkDAAObayenYoMq5ikLcz_ntrsvUhpSgMkAAv-rAAKkPTlJ3UZMii4AAeJpPQQ",
+  "message_id": 155,
+  "caption": "Akdeniz'in en büyük 5 adası 🏝️ 1 numaranın üstünde Avrupa'nın en yüksek aktif yanardağı var! Sence hangisi? 👇\n\n#akdeniz #ada #tatil #coğrafya #bilgi #reels #keşfet",
+  "theme": "özel",
+  "created": "2026-12-20T10:01:07+00:00"
+ },
  "tg_offset": 518928520,
- "last_daily": "20261219",
+ "last_daily": "20261220",
  "last_theme": "mercan"
 }
