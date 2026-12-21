@@ -241,8 +241,16 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": null,
+ "pending": {
+  "key": "20261221",
+  "topic_id": "avrupanin-en-buyuk-5-ulkesi",
+  "file_id": "BAACAgIAAxkDAAOeayj4OY8W-AZkwRoOHGFWYUWdJTIAAlStAAJGwElJuGvmNY-81j89BA",
+  "message_id": 158,
+  "caption": "Tamamı Avrupa'da olan en büyük 5 ülke 🗺️ Rusya'yı saymazsak 1 numara seni şaşırtabilir! Sence hangisi? 👇\n\n#avrupa #ülke #harita #coğrafya #bilgi #reels #keşfet",
+  "theme": "özel",
+  "created": "2026-12-21T09:58:18+00:00"
+ },
  "tg_offset": 518928521,
- "last_daily": "20261220",
+ "last_daily": "20261221",
  "last_theme": "mercan"
 }
