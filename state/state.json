@@ -247,8 +247,16 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": null,
+ "pending": {
+  "key": "20261223",
+  "topic_id": "asteroit-kusaginin-en-buyuk-5-cismi",
+  "file_id": "BAACAgIAAxkDAAOlayubptaGP2Zikfp7fQvrWC9ys1QAAlKrAAJrBFlJ1qP2nGtU76U9BA",
+  "message_id": 165,
+  "caption": "Asteroit kuşağının en büyük 5 cismi ☄️ 1 numara tek başına kuşağın kütlesinin 3'te 1'i! Sence hangisi? 👇\n\n#uzay #asteroit #astronomi #güneşsistemi #bilgi #reels #keşfet",
+  "theme": "özel",
+  "created": "2026-12-23T10:00:07+00:00"
+ },
  "tg_offset": 518928523,
- "last_daily": "20261222",
+ "last_daily": "20261223",
  "last_theme": "mercan"
 }
