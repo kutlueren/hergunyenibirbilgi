@@ -253,8 +253,16 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": null,
+ "pending": {
+  "key": "20261224",
+  "topic_id": "yer-kabugunda-en-bol-5-element",
+  "file_id": "BAACAgIAAxkDAAOoayztAanfjqKsB6HlChdQB6x90UYAAi61AAJ8mGlJ2PxjRYfY3Fk9BA",
+  "message_id": 168,
+  "caption": "Yer kabuğunda en bol 5 element 🪨 Kabuğun neredeyse yarısı soluduğumuz bir gazdan! Sence hangisi? 👇\n\n#bilim #kimya #element #doğa #bilgi #reels #keşfet",
+  "theme": "özel",
+  "created": "2026-12-24T09:59:30+00:00"
+ },
  "tg_offset": 518928524,
- "last_daily": "20261223",
+ "last_daily": "20261224",
  "last_theme": "mercan"
 }
