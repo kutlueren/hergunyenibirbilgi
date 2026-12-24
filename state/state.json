@@ -245,6 +245,12 @@
    "date": "2026-12-23T10:00:36+00:00",
    "ig_media_id": "18145343884620621",
    "permalink": "https://www.instagram.com/reel/DhSXYdDOJBy/"
+  },
+  {
+   "id": "yer-kabugunda-en-bol-5-element",
+   "date": "2026-12-24T10:32:58+00:00",
+   "ig_media_id": "17877424143646204",
+   "permalink": "https://www.instagram.com/reel/DhU_zvnMtHC/"
   }
  ],
  "rejected": [
@@ -253,16 +259,8 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": {
-  "key": "20261224",
-  "topic_id": "yer-kabugunda-en-bol-5-element",
-  "file_id": "BAACAgIAAxkDAAOoayztAanfjqKsB6HlChdQB6x90UYAAi61AAJ8mGlJ2PxjRYfY3Fk9BA",
-  "message_id": 168,
-  "caption": "Yer kabuğunda en bol 5 element 🪨 Kabuğun neredeyse yarısı soluduğumuz bir gazdan! Sence hangisi? 👇\n\n#bilim #kimya #element #doğa #bilgi #reels #keşfet",
-  "theme": "özel",
-  "created": "2026-12-24T09:59:30+00:00"
- },
- "tg_offset": 518928524,
+ "pending": null,
+ "tg_offset": 518928525,
  "last_daily": "20261224",
  "last_theme": "mercan"
 }
