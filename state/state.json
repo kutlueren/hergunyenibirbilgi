@@ -251,6 +251,12 @@
    "date": "2026-12-24T10:32:58+00:00",
    "ig_media_id": "17877424143646204",
    "permalink": "https://www.instagram.com/reel/DhU_zvnMtHC/"
+  },
+  {
+   "id": "insan-vucudunda-en-bol-5-element",
+   "date": "2026-12-25T10:02:34+00:00",
+   "ig_media_id": "18143270479629803",
+   "permalink": "https://www.instagram.com/reel/DhXhIC3op5X/"
   }
  ],
  "rejected": [
@@ -259,16 +265,8 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": {
-  "key": "20261225",
-  "topic_id": "insan-vucudunda-en-bol-5-element",
-  "file_id": "BAACAgIAAxkDAAOray4-bKB9nwLLAefNSnBek18DgkMAAumrAAIzonBJxhwneR3_-gc9BA",
-  "message_id": 171,
-  "caption": "İnsan vücudunda en bol 5 element 🧬 Vücudunun üçte ikisi aslında bir gaz elementi! Sence hangisi? 👇\n\n#bilim #insan #vücut #kimya #bilgi #reels #keşfet",
-  "theme": "özel",
-  "created": "2026-12-25T09:59:09+00:00"
- },
- "tg_offset": 518928525,
+ "pending": null,
+ "tg_offset": 518928526,
  "last_daily": "20261225",
  "last_theme": "mercan"
 }
