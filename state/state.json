@@ -257,6 +257,12 @@
    "date": "2026-12-25T10:02:34+00:00",
    "ig_media_id": "18143270479629803",
    "permalink": "https://www.instagram.com/reel/DhXhIC3op5X/"
+  },
+  {
+   "id": "atmosferdeki-4-gaz",
+   "date": "2026-12-26T11:00:16+00:00",
+   "ig_media_id": "18476620339190510",
+   "permalink": "https://www.instagram.com/reel/DhaMhwcOFbp/"
   }
  ],
  "rejected": [
@@ -265,16 +271,8 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": {
-  "key": "20261226",
-  "topic_id": "atmosferdeki-4-gaz",
-  "file_id": "BAACAgIAAxkDAAOuay-QLqK3XZY5u71PiIxdK9uafOQAAqquAAIzonhJx6k8G_Z8sG09BA",
-  "message_id": 174,
-  "caption": "Soluduğumuz havadaki en bol 4 gaz 🌬️ Havanın sadece beşte biri oksijen! Sence 1 numara hangisi? 👇\n\n#bilim #hava #atmosfer #doğa #bilgi #reels #keşfet",
-  "theme": "özel",
-  "created": "2026-12-26T10:00:14+00:00"
- },
- "tg_offset": 518928526,
+ "pending": null,
+ "tg_offset": 518928527,
  "last_daily": "20261226",
  "last_theme": "mercan"
 }
