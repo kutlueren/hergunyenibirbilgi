@@ -271,7 +271,15 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": null,
+ "pending": {
+  "key": "20261227",
+  "topic_id": "en-uzun-tahtta-kalan-5-osmanli-padisahi",
+  "file_id": "BAACAgIAAxkDAAOzazDtP0xqahFhKFp-4PvLoBYNg4QAAmqyAALoxYhJeUNRCEQ0tX09BA",
+  "message_id": 179,
+  "caption": "En uzun tahtta kalan 5 Osmanlı padişahı 👑 1 numara neredeyse yarım asır tahtta kaldı! Sence hangisi? 👇\n\n#tarih #osmanlı #padişah #türkiye #bilgi #reels #keşfet",
+  "theme": "özel",
+  "created": "2026-12-27T10:49:35+00:00"
+ },
  "tg_offset": 518928528,
  "last_daily": "20261227",
  "last_theme": "mercan"
