@@ -269,6 +269,12 @@
    "date": "2026-12-27T10:54:11+00:00",
    "ig_media_id": "18136569544873221",
    "permalink": "https://www.instagram.com/reel/DhcwuD-Byj_/"
+  },
+  {
+   "id": "gunes-isiginin-gezegenlere-ulasma-suresi",
+   "date": "2026-12-28T16:07:50+00:00",
+   "ig_media_id": "18211693459373923",
+   "permalink": "https://www.instagram.com/reel/Dhf5USrtyOs/"
   }
  ],
  "rejected": [
@@ -277,16 +283,8 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": {
-  "key": "20261228",
-  "topic_id": "gunes-isiginin-gezegenlere-ulasma-suresi",
-  "file_id": "BAACAgIAAxkDAAO2azIz2w1sGD9FOGDHDHjSxPkQDggAAlivAAL9BphJrYi_hWUIIY49BA",
-  "message_id": 182,
-  "caption": "Güneş ışığının en geç ulaştığı 5 gezegen ☀️ 1 numaraya ışık 4 saatten fazla sürede ulaşıyor! Sence hangisi? 👇\n\n#uzay #gezegen #astronomi #ışık #bilgi #reels #keşfet",
-  "theme": "özel",
-  "created": "2026-12-28T10:03:07+00:00"
- },
- "tg_offset": 518928529,
+ "pending": null,
+ "tg_offset": 518928531,
  "last_daily": "20261228",
  "last_theme": "mercan"
 }
