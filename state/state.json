@@ -283,8 +283,16 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": null,
+ "pending": {
+  "key": "20261229",
+  "topic_id": "en-cok-ormani-olan-5-ulke",
+  "file_id": "BAACAgIAAxkDAAO5azOEt2Eb07sRw7mxxQyWhhlRrNYAAmOvAAL9BqBJKbt36DVEgRc9BA",
+  "message_id": 185,
+  "caption": "En çok ormanı olan 5 ülke 🌲 Dünyadaki ormanların beşte biri tek ülkede! Sence hangisi? 👇\n\n#orman #doğa #dünya #çevre #bilgi #reels #keşfet",
+  "theme": "özel",
+  "created": "2026-12-29T10:00:23+00:00"
+ },
  "tg_offset": 518928531,
- "last_daily": "20261228",
+ "last_daily": "20261229",
  "last_theme": "mercan"
 }
