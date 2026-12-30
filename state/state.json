@@ -281,6 +281,12 @@
    "date": "2026-12-29T11:11:10+00:00",
    "ig_media_id": "17962521963278180",
    "permalink": "https://www.instagram.com/reel/Dhh8J6UIAL0/"
+  },
+  {
+   "id": "kitalarin-nufusu",
+   "date": "2026-12-30T10:23:00+00:00",
+   "ig_media_id": "17987006493141217",
+   "permalink": "https://www.instagram.com/reel/Dhkbgnmy0VD/"
   }
  ],
  "rejected": [
@@ -289,16 +295,8 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": {
-  "key": "20261230",
-  "topic_id": "kitalarin-nufusu",
-  "file_id": "BAACAgIAAxkDAAO8azTVzrD53BInx0_L5NJLyMCKH0QAApDCAAKk1KFJ4nptvEe9tCQ9BA",
-  "message_id": 188,
-  "caption": "Kıtalar nüfusa göre 🌍 Dünyadaki her 10 kişiden 6'sı 1 numarada yaşıyor! Sence hangisi? 👇\n\n#nüfus #kıta #dünya #coğrafya #bilgi #reels #keşfet",
-  "theme": "özel",
-  "created": "2026-12-30T09:58:39+00:00"
- },
- "tg_offset": 518928532,
+ "pending": null,
+ "tg_offset": 518928533,
  "last_daily": "20261230",
  "last_theme": "mercan"
 }
