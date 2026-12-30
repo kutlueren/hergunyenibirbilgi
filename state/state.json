@@ -289,8 +289,16 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": null,
+ "pending": {
+  "key": "20261230",
+  "topic_id": "kitalarin-nufusu",
+  "file_id": "BAACAgIAAxkDAAO8azTVzrD53BInx0_L5NJLyMCKH0QAApDCAAKk1KFJ4nptvEe9tCQ9BA",
+  "message_id": 188,
+  "caption": "Kıtalar nüfusa göre 🌍 Dünyadaki her 10 kişiden 6'sı 1 numarada yaşıyor! Sence hangisi? 👇\n\n#nüfus #kıta #dünya #coğrafya #bilgi #reels #keşfet",
+  "theme": "özel",
+  "created": "2026-12-30T09:58:39+00:00"
+ },
  "tg_offset": 518928532,
- "last_daily": "20261229",
+ "last_daily": "20261230",
  "last_theme": "mercan"
 }
