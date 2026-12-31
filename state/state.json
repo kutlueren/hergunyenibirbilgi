@@ -287,6 +287,12 @@
    "date": "2026-12-30T10:23:00+00:00",
    "ig_media_id": "17987006493141217",
    "permalink": "https://www.instagram.com/reel/Dhkbgnmy0VD/"
+  },
+  {
+   "id": "dunyanin-en-buyuk-5-ekonomisi",
+   "date": "2026-12-31T09:57:55+00:00",
+   "ig_media_id": "18055852130832435",
+   "permalink": "https://www.instagram.com/reel/Dhm9b7tpnO0/"
   }
  ],
  "rejected": [
@@ -295,16 +301,8 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": {
-  "key": "20261231",
-  "topic_id": "dunyanin-en-buyuk-5-ekonomisi",
-  "file_id": "BAACAgIAAxkDAAO_azYnBKEOtfBCAAK6Ug79hoGJP0MAAhO7AAKCnrBJjIfU9vH2Wfk9BA",
-  "message_id": 191,
-  "caption": "Dünyanın en büyük 5 ekonomisi 💰 1 numaranın ekonomisi 3. sıradakinin 6 katı! Sence hangisi? 👇\n\n#ekonomi #dünya #para #imf #bilgi #reels #keşfet",
-  "theme": "özel",
-  "created": "2026-12-31T09:57:25+00:00"
- },
- "tg_offset": 518928533,
+ "pending": null,
+ "tg_offset": 518928534,
  "last_daily": "20261231",
  "last_theme": "mercan"
 }
