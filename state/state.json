@@ -295,8 +295,16 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": null,
+ "pending": {
+  "key": "20261231",
+  "topic_id": "dunyanin-en-buyuk-5-ekonomisi",
+  "file_id": "BAACAgIAAxkDAAO_azYnBKEOtfBCAAK6Ug79hoGJP0MAAhO7AAKCnrBJjIfU9vH2Wfk9BA",
+  "message_id": 191,
+  "caption": "Dünyanın en büyük 5 ekonomisi 💰 1 numaranın ekonomisi 3. sıradakinin 6 katı! Sence hangisi? 👇\n\n#ekonomi #dünya #para #imf #bilgi #reels #keşfet",
+  "theme": "özel",
+  "created": "2026-12-31T09:57:25+00:00"
+ },
  "tg_offset": 518928533,
- "last_daily": "20261230",
+ "last_daily": "20261231",
  "last_theme": "mercan"
 }
