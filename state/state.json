@@ -301,8 +301,16 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": null,
+ "pending": {
+  "key": "20270101",
+  "topic_id": "turkiyenin-en-yuksek-4-binasi",
+  "file_id": "BAACAgIAAxkDAAPCazd4z90u0XajoGkNrOnYM_XRhXkAAqurAAKCnsBJIIXfqw9dWQY9BA",
+  "message_id": 194,
+  "caption": "Türkiye'nin en yüksek 4 binası 🏙️ 1 numara 2024'te bitti ve rakibini 50 metre geçti! Sence hangisi? 👇\n\n#türkiye #istanbul #mimari #bina #bilgi #reels #keşfet",
+  "theme": "özel",
+  "created": "2027-01-01T09:58:41+00:00"
+ },
  "tg_offset": 518928534,
- "last_daily": "20261231",
+ "last_daily": "20270101",
  "last_theme": "mercan"
 }
