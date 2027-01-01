@@ -293,6 +293,12 @@
    "date": "2026-12-31T09:57:55+00:00",
    "ig_media_id": "18055852130832435",
    "permalink": "https://www.instagram.com/reel/Dhm9b7tpnO0/"
+  },
+  {
+   "id": "turkiyenin-en-yuksek-4-binasi",
+   "date": "2027-01-01T13:15:28+00:00",
+   "ig_media_id": "17927658192540466",
+   "permalink": "https://www.instagram.com/reel/Dhp4xAzJwI3/"
   }
  ],
  "rejected": [
@@ -301,16 +307,8 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": {
-  "key": "20270101",
-  "topic_id": "turkiyenin-en-yuksek-4-binasi",
-  "file_id": "BAACAgIAAxkDAAPCazd4z90u0XajoGkNrOnYM_XRhXkAAqurAAKCnsBJIIXfqw9dWQY9BA",
-  "message_id": 194,
-  "caption": "Türkiye'nin en yüksek 4 binası 🏙️ 1 numara 2024'te bitti ve rakibini 50 metre geçti! Sence hangisi? 👇\n\n#türkiye #istanbul #mimari #bina #bilgi #reels #keşfet",
-  "theme": "özel",
-  "created": "2027-01-01T09:58:41+00:00"
- },
- "tg_offset": 518928534,
+ "pending": null,
+ "tg_offset": 518928535,
  "last_daily": "20270101",
  "last_theme": "mercan"
 }
