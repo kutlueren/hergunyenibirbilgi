@@ -307,8 +307,16 @@
    "date": "2026-11-22T10:59:02+00:00"
   }
  ],
- "pending": null,
+ "pending": {
+  "key": "20270102",
+  "topic_id": "sesin-en-hizli-ilerledigi-5-madde",
+  "file_id": "BAACAgIAAxkDAAPFazjKQsHoQ_l_fAPz5CGiqoqMEtUAAh2zAAKx4MFJQxmMoIA92ys9BA",
+  "message_id": 197,
+  "caption": "Sesin en hızlı ilerlediği 5 madde 🔊 1 numarada havadakinden 35 kat hızlı! Sence hangisi? 👇\n\n#bilim #fizik #ses #ilginç #bilgi #reels #keşfet",
+  "theme": "özel",
+  "created": "2027-01-02T09:58:27+00:00"
+ },
  "tg_offset": 518928535,
- "last_daily": "20270101",
+ "last_daily": "20270102",
  "last_theme": "mercan"
 }
